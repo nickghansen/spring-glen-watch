@@ -37,6 +37,15 @@
   .leaflet-popup-content { width:320px !important; }
   .tl { margin:6px 0 0; padding-left:16px; font-size:12px; }
   a { color:var(--sg); }
+  main { position:relative; min-height:0; }
+  #detail { position:absolute; inset:0; z-index:1000; display:none; align-items:center; justify-content:center;
+            background:rgba(29,35,48,.25); padding:24px; }
+  #detail.show { display:flex; }
+  #detail .box { background:#fff; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,.25);
+                 width:min(480px, 100%); max-height:80%; overflow:auto; padding:18px 20px; position:relative; }
+  #detail .x { position:absolute; top:8px; right:10px; border:0; background:none; font-size:20px;
+               line-height:1; color:var(--muted); cursor:pointer; }
+  #detail .note { color:var(--muted); font-size:12px; margin-top:10px; }
   @media (max-width: 760px) { body { grid-template-columns:1fr; grid-template-rows: 50vh 50vh; } #map { height:50vh; } }
 </style>
 </head>
@@ -53,13 +62,15 @@
   </div>
   <div id="list"></div>
 </aside>
-<div id="map"></div>
+<main><div id="map"></div>
+  <div id="detail"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="dbody"></div></div></div>
+</main>
 <script>
 const OPEN = s => ({approved:'yes', approved_with_conditions:'yes', denied:'no', denied_without_prejudice:'no', withdrawn:'no'})[s] || 'open';
 const LABEL = s => s.replace(/_/g, ' ');
 const COLOR = {open:'#d97706', yes:'#15803d', no:'#b91c1c'};
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
-const title = p => p.addresses || (p.description.length > 70 ? p.description.slice(0, 67) + '…' : p.description);
+const title = p => p.addresses || p.description;
 const fmt = d => d ? new Date(d + 'T12:00').toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'}) : '';
 
 const map = L.map('map', {zoomSnap: 0.5});
@@ -97,9 +108,9 @@ function visible() {
 }
 
 function popup(p) {
-  return `<b>${esc(title(p))}</b><br>
+  return `<b>${esc(p.addresses || p.description)}</b><br>
     <span class="pill ${OPEN(p.status)}">${esc(LABEL(p.status))}</span>
-    <div style="margin-top:6px">${esc(p.description)}</div>
+    ${p.addresses ? `<div style="margin-top:6px">${esc(p.description)}</div>` : ''}
     ${p.next_step ? `<div style="margin-top:4px"><b>Next:</b> ${esc(p.next_step)}${p.next_date ? ' (' + fmt(p.next_date) + ')' : ''}</div>` : ''}
     <ol class="tl">${p.timeline.map(t => `<li>${fmt(t.meeting_date)} · ${esc(t.board)}${t.app_number ? ' #' + esc(t.app_number) : ''}: ${esc(LABEL(t.action))}. ${esc(t.action_detail)} <a href="${esc(t.minutes_link)}" target="_blank">minutes</a></li>`).join('')}</ol>`;
 }
@@ -107,9 +118,22 @@ function popup(p) {
 function select(id, pan = true) {
   selected = id;
   const m = markers[id];
+  closeDetail();
   if (m && pan) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 16)); m.openPopup(); }
+  else if (!m && pan) {
+    const p = data.projects.find(x => x.project_id === id);
+    map.closePopup();
+    document.getElementById('dbody').innerHTML = popup(p) +
+      `<div class="note">${esc(p.town)} · not on the map: ${p.addresses ? 'this address could not be located' : 'no specific address in the minutes'}.</div>`;
+    document.getElementById('detail').classList.add('show');
+  }
   document.querySelectorAll('.card').forEach(c => c.classList.toggle('sel', c.dataset.id === id));
 }
+
+function closeDetail() { document.getElementById('detail').classList.remove('show'); }
+document.querySelector('#detail .x').onclick = closeDetail;
+document.getElementById('detail').onclick = e => { if (e.target.id === 'detail') closeDetail(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
 
 function render() {
   const list = document.getElementById('list');
@@ -128,15 +152,15 @@ function render() {
       <div class="t">${esc(title(p))}</div>
       <div><span class="pill ${OPEN(p.status)}">${esc(LABEL(p.status))}</span>
         <span class="m">${esc(p.town)} ${esc(p.boards)} · ${fmt(p.last_seen)}</span></div>
-      <div class="m">${esc(p.description)}</div>
+      ${p.addresses ? `<div class="m">${esc(p.description)}</div>` : ''}
       ${p.next_step ? `<div class="m"><b>Next:</b> ${esc(p.next_step)}${p.next_date ? ' (' + fmt(p.next_date) + ')' : ''}</div>` : ''}
-      ${p.lat == null ? '<div class="m"><i>Not on map: address could not be located</i></div>' : ''}
+      ${p.lat == null ? '<div class="m"><i>Not on map · click for details</i></div>' : ''}
     </div>`).join('') : '<div class="card m">Nothing matches these filters.</div>';
   list.querySelectorAll('.card[data-id]').forEach(c => c.onclick = () => select(c.dataset.id));
 }
 
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
-  tab = b.dataset.tab; document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b)); render();
+  closeDetail(); tab = b.dataset.tab; document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b)); render();
 });
 ['fBoard', 'fStatus'].forEach(id => document.getElementById(id).onchange = render);
 </script>
