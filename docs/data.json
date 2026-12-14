@@ -121,6 +121,84 @@
    ]
   },
   {
+   "project_id": "HAM-whitney-ave",
+   "town": "Hamden",
+   "addresses": "Whitney Avenue",
+   "description": "Feasibility study to extend sewer service along Whitney Avenue north of Mount Carmel and Westwood up to Brooksvale to support medical and commercial development, funded by ARPA and the Greater New Haven WPCA.",
+   "boards": "Economic Development",
+   "current_board": "Economic Development",
+   "status": "discussed",
+   "next_step": "Feasibility study begins spring 2026.",
+   "next_date": "",
+   "first_seen": "2025-12-09",
+   "last_seen": "2025-12-09",
+   "app_numbers": "",
+   "lat": null,
+   "lon": null,
+   "timeline": [
+    {
+     "meeting_date": "2025-12-09",
+     "board": "Economic Development",
+     "app_number": "",
+     "action": "discussed",
+     "action_detail": "Study to begin spring 2026.",
+     "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11447,plainText=false)"
+    }
+   ]
+  },
+  {
+   "project_id": "HAM-skiff-st",
+   "town": "Hamden",
+   "addresses": "Skiff Street",
+   "description": "New development interest in the open field, a former manufacturing site near Skiff Street by the parkway; no specific plans defined.",
+   "boards": "Economic Development",
+   "current_board": "Economic Development",
+   "status": "discussed",
+   "next_step": "",
+   "next_date": "",
+   "first_seen": "2025-12-09",
+   "last_seen": "2025-12-09",
+   "app_numbers": "",
+   "lat": null,
+   "lon": null,
+   "timeline": [
+    {
+     "meeting_date": "2025-12-09",
+     "board": "Economic Development",
+     "app_number": "",
+     "action": "discussed",
+     "action_detail": "Chairman noted emerging interest; no plans yet.",
+     "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11447,plainText=false)"
+    }
+   ]
+  },
+  {
+   "project_id": "HAM-102-acre-contaminated-former-winchester",
+   "town": "Hamden",
+   "addresses": "",
+   "description": "102-acre contaminated former Winchester Repeating Arms property with six ponds near Dixwell Avenue, Treadwell Street, Leader Hill Road and Putnam Avenue; roughly 20-28 acres may have development potential along Dixwell Avenue.",
+   "boards": "Economic Development",
+   "current_board": "Economic Development",
+   "status": "discussed",
+   "next_step": "Community meeting on May 13 at Spring Glen Church; possible invitation to the Six Lakes Coalition to present at a future meeting.",
+   "next_date": "",
+   "first_seen": "2026-05-12",
+   "last_seen": "2026-05-12",
+   "app_numbers": "",
+   "lat": null,
+   "lon": null,
+   "timeline": [
+    {
+     "meeting_date": "2026-05-12",
+     "board": "Economic Development",
+     "app_number": "",
+     "action": "discussed",
+     "action_detail": "Chair reviewed site history, Chamber of Commerce letter to DEEP supporting cleanup, and redevelopment potential; no vote taken.",
+     "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13243,plainText=false)"
+    }
+   ]
+  },
+  {
    "project_id": "HAM-0-connolly-pkwy",
    "town": "Hamden",
    "addresses": "0 Connolly Parkway",
@@ -702,10 +780,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-08-18",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13716,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 1,
+   "spring_glen_items": 0,
+   "summary": "The Commission issued a favorable C.G.S. \u00a78-24 report to the Legislative Council on a proposed conservation easement modification agreement with Whitney Center, Inc. at 200 Leeder Hill Drive.",
+   "cost_usd": 0.0204
   },
   {
    "town": "Hamden",
@@ -715,10 +793,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-08-27",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13780,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 1,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission held the continued public hearing on IWC #26-1273 for a multi-unit residential development at 1605 Sherman Avenue, closed the hearing, and tabled deliberations to September 2, 2026.",
+   "cost_usd": 0.043
   },
   {
    "town": "North Haven",
@@ -741,10 +819,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-08-12",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13683,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 3,
+   "spring_glen_items": 0,
+   "summary": "The Commission held a public hearing on and approved with conditions a hand car wash at 144 Arch Street, approved with conditions a site plan amendment for a commercial poultry and vegetable farm at 486 Wintergreen Avenue, and discussed the timeline for updating the Plan of Conservation and Development.",
+   "cost_usd": 0.0633
   },
   {
    "town": "North Haven",
@@ -806,10 +884,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-07-28",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13581,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 6,
+   "spring_glen_items": 0,
+   "summary": "The Economic Development Commission took no formal land-use actions but discussed several specific properties and projects, including Hindinger Farm, House of Heroes' warehouse at 555 Sherman Avenue, a pending 99-unit apartment hearing, the Hamden Plaza former Panera retrofit, the Walmart Supercenter conversion, and the Town Center Master Plan.",
+   "cost_usd": 0.0392
   },
   {
    "town": "Hamden",
@@ -819,10 +897,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-07-21",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13528,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 4,
+   "spring_glen_items": 0,
+   "summary": "The Commission approved a medical office special permit at 4133 Whitney Avenue, a re-subdivision and warehouse site plan at 555 Sherman Avenue/Lot B Old Hill Road for House of Heroes, and continued a farm site plan amendment at 486 Wintergreen Avenue.",
+   "cost_usd": 0.0456
   },
   {
    "town": "North Haven",
@@ -845,10 +923,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-08-06",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13638,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission approved with conditions a lot creation and warehouse at 555 Sherman Avenue and continued the public hearing on a multi-unit residential development at 1605 Sherman Avenue to August 5, 2026.",
+   "cost_usd": 0.0389
   },
   {
    "town": "North Haven",
@@ -897,10 +975,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-06-30",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13424,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 3,
+   "spring_glen_items": 0,
+   "summary": "The Commission approved a special permit for a wellness center at 2693 Whitney Avenue, adopted town-wide middle housing zoning text amendments effective July 1, 2026, and discussed possible regulation changes for 2- and 3-family homes.",
+   "cost_usd": 0.038
   },
   {
    "town": "Hamden",
@@ -1040,10 +1118,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-05-28",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13283,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 1,
+   "spring_glen_items": 0,
+   "summary": "The Hamden ZBA held a public hearing on and unanimously approved a rear yard setback variance for a lot line reconfiguration at 1349 & 1355 Dixwell Avenue.",
+   "cost_usd": 0.0232
   },
   {
    "town": "North Haven",
@@ -1079,10 +1157,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-05-18",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13243,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 7,
+   "spring_glen_items": 1,
+   "summary": "The Economic Development Commission held no formal application votes but discussed several specific properties and projects, including the 60 Putnam Avenue YMCA redevelopment, the Six Lakes site, High Meadows, Firehouse Engine Company 2, UC Cheese expansion, 1890 Dixwell Avenue, and the former Hamden Middle School site.",
+   "cost_usd": 0.0604
   },
   {
    "town": "Hamden",
@@ -1196,10 +1274,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-05-18",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13241,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 3,
+   "spring_glen_items": 0,
+   "summary": "The Economic Development Commission handled no formal land-use applications but discussed a reported 145-unit housing project on Old Coach Highway, ConnCORP's lower Dixwell Avenue projects, and the old middle school site.",
+   "cost_usd": 0.0242
   },
   {
    "town": "Hamden",
@@ -1222,10 +1300,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-04-17",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13032,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission approved with conditions (3-2) the Town's sidewalk installation project on Benham Street and Treadwell Street, and staff noted an upcoming application for 1605 Sherman Avenue.",
+   "cost_usd": 0.0503
   },
   {
    "town": "North Haven",
@@ -1287,10 +1365,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-03-26",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12929,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 1,
+   "spring_glen_items": 0,
+   "summary": "The Zoning Board of Appeals held a public hearing on and approved one variance for increased impervious coverage at 104 Lincoln Street.",
+   "cost_usd": 0.0209
   },
   {
    "town": "North Haven",
@@ -1313,10 +1391,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-03-17",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12888,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 5,
+   "spring_glen_items": 0,
+   "summary": "The Economic Development Commission held informational discussions on local business updates, disused properties, and the BRT project, with no land-use applications acted upon.",
+   "cost_usd": 0.0277
   },
   {
    "town": "Hamden",
@@ -1326,10 +1404,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-03-17",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12886,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Commission held a public hearing on and approved with one condition a re-subdivision at 600 Shepard Avenue to split off the church's parsonage house parcel, and received a summary of state Public Act 25-1.",
+   "cost_usd": 0.0266
   },
   {
    "town": "Hamden",
@@ -1339,10 +1417,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-03-11",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12852,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission reviewed and tabled the Town's Benham Street and Treadwell Street sidewalk application (IWC #26-1271) pending a late-March site inspection, and received an update on the West Woods storm water catch-basin medallion program.",
+   "cost_usd": 0.0422
   },
   {
    "town": "North Haven",
@@ -1378,10 +1456,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-03-04",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12799,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Commission held a public hearing on and approved with conditions the Town of Hamden's new fire station at 466 Putnam Avenue, and released a surety bond for a completed retail store at 4107 Whitney Avenue.",
+   "cost_usd": 0.0399
   },
   {
    "town": "Hamden",
@@ -1443,10 +1521,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-02-19",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11758,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Commission approved with conditions the PDD #3 final site development plan for 1407-1409 Dixwell Avenue and issued a favorable 8-24 report to the Legislative Council on Six Lakes informational signage along the Farmington Canal Greenway.",
+   "cost_usd": 0.049
   },
   {
    "town": "Hamden",
@@ -1495,10 +1573,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-02-03",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11649,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 3,
+   "spring_glen_items": 0,
+   "summary": "The Commission held a public hearing on and approved with conditions a 3-unit multifamily Special Permit and Site Plan at 14 Sebec Street along with its CAM Consistency Review, and discussed the new state housing law H.B. 8002.",
+   "cost_usd": 0.0418
   },
   {
    "town": "North Haven",
@@ -1547,10 +1625,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-02-17",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11745,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 4,
+   "spring_glen_items": 0,
+   "summary": "The Economic Development Commission heard business updates on new tenants at 2300 Dixwell Avenue and 2400 Whitney Avenue, discussed the 2025 Annual Report including the High Meadows project, and heard a Quinnipiac University presentation referencing the Noble Gas mixed-use project; no applications were acted on.",
+   "cost_usd": 0.0286
   },
   {
    "town": "Hamden",
@@ -1573,10 +1651,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2026-01-14",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11562,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission approved with 21 conditions the New Haven Country Club's clubhouse, site, and drainage improvements at 160 Hartford Turnpike, and staff noted a possible future application for 1605 Sherman Avenue.",
+   "cost_usd": 0.0556
   },
   {
    "town": "North Haven",
@@ -1599,10 +1677,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2025-12-22",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11476,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 1,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission held a site inspection at the New Haven Country Club for a pending application covering clubhouse, site and drainage improvements.",
+   "cost_usd": 0.0523
   },
   {
    "town": "Hamden",
@@ -1651,10 +1729,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2025-12-15",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11447,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 7,
+   "spring_glen_items": 2,
+   "summary": "The Economic Development Commission heard updates on the High Meadows redevelopment (on hold, second RFP respondent in negotiations), Firehouse #2 CIF grant, Trader Joe's build-out, a Whitney Avenue sewer extension feasibility study, demolition of the old Hamden Middle School, Skiff Street field interest, and the CDBG Fa\u00e7ade Improvement Program.",
+   "cost_usd": 0.0616
   },
   {
    "town": "Hamden",
@@ -1677,10 +1755,10 @@
    "minutes_posted": "Y",
    "minutes_posted_on": "2025-12-11",
    "minutes_link": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11404,plainText=false)",
-   "items": "",
-   "spring_glen_items": "",
-   "summary": "",
-   "cost_usd": ""
+   "items": 2,
+   "spring_glen_items": 0,
+   "summary": "The Inland Wetlands Commission noted the withdrawal of the 1605 Sherman Avenue multi-unit residential application and reviewed and tabled the New Haven Country Club clubhouse, site, and drainage improvements application at 160 Hartford Turnpike pending a December site inspection.",
+   "cost_usd": 0.0347
   },
   {
    "town": "North Haven",

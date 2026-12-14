@@ -47,6 +47,13 @@ TABS = {
         ("Items", "items", 7, "num"), ("Spring Glen items", "spring_glen_items", 9, "num"),
         ("Summary", "summary", 80, "wrap"), ("Minutes", "minutes_link", 9, "link"),
         ("Extraction cost ($)", "cost_usd", 10, "money")]),
+    "Runs": ("runs.csv", [
+        ("Run date", "run_date", 11, "date"), ("Summary", "summary", 50, "wrap"),
+        ("New Spring Glen items", "spring_glen_detail", 70, "wrap"),
+        ("New minutes", "new_minutes", 9, "num"), ("New projects", "new_projects", 9, "num"),
+        ("Updated projects", "updated_projects", 9, "num"), ("Spring Glen items", "new_spring_glen", 9, "num"),
+        ("Minutes added", "minutes_added", 50, "wrap"), ("Cost ($)", "cost_usd", 9, "money"),
+        ("Window", "window", 24, "text")]),
 }
 
 ABOUT = [
@@ -65,6 +72,8 @@ ABOUT = [
                  "application number, including numbers cited in another board's minutes."),
     ("Actions", "One row per item per meeting."),
     ("Meetings", "Every scheduled meeting in range, whether minutes are posted yet, and what was found."),
+    ("Runs", "One row per run, newest first: minutes that appeared since the previous run, new and updated "
+             "projects, and the Spring Glen items among them."),
 ]
 
 

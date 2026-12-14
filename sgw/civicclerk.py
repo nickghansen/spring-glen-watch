@@ -1,8 +1,11 @@
 """CivicClerk public API: list meetings and fetch minutes as plain text."""
+import io
 import json
 import time
 import urllib.parse
 import urllib.request
+
+from pypdf import PdfReader
 
 from .config import RAW
 
@@ -54,9 +57,17 @@ def list_meetings(tenant, category_ids, since, until):
 
 
 def minutes_text(tenant, file_id):
-    """Plain text of a minutes file, cached on disk."""
+    """Plain text of a minutes file, cached on disk.
+
+    CivicClerk's plainText conversion sometimes returns nothing for a PDF that
+    does have a text layer; then read the PDF itself with pypdf.
+    """
     path = RAW / f"{tenant}-{file_id}.txt"
-    if not path.exists():
+    if not path.exists() or len(path.read_text(encoding="utf-8", errors="replace").strip()) < 200:
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(_get(file_url(tenant, file_id, plain=True)))
+        text = _get(file_url(tenant, file_id, plain=True)).decode("utf-8", "replace")
+        if len(text.strip()) < 200:
+            reader = PdfReader(io.BytesIO(_get(file_url(tenant, file_id))))
+            text = "\n".join((pg.extract_text() or "") for pg in reader.pages)
+        path.write_text(text, encoding="utf-8")
     return path.read_text(encoding="utf-8", errors="replace")

@@ -6,7 +6,10 @@ import sys
 
 from . import civicclerk, extract, revize
 from .build import build, write
+from . import runs
 from .config import DATA, MODEL, TOWNS
+
+HISTORY_START = "2025-12-01"
 
 
 def collect(since, until, towns=None):
@@ -43,7 +46,8 @@ def main(argv=None):
     ap.add_argument("cmd", choices=["run", "fetch", "build"],
                     help="fetch: download minutes only (free); build: rebuild outputs from cached "
                          "extractions (no API calls); run: fetch + extract + build")
-    ap.add_argument("--since", default=(dt.date.today() - dt.timedelta(days=60)).isoformat())
+    ap.add_argument("--since", default=HISTORY_START,
+                    help="start of the tracked history; outputs cover everything since (default %(default)s)")
     ap.add_argument("--until", default=(dt.date.today() + dt.timedelta(days=1)).isoformat())
     ap.add_argument("--limit", type=int, help="extract at most N new minutes documents")
     ap.add_argument("--force", action="store_true", help="re-extract even if cached")
@@ -83,6 +87,11 @@ def main(argv=None):
         print(f"extracted {new} new docs with {MODEL}: in={usage_in} out={usage_out} tokens, ${spent:.3f}")
     projects, actions, rows = build(meetings, extractions)
     write(projects, actions, rows)
+    if a.cmd == "run" and not a.town:
+        rec = runs.record(meetings, projects, actions, spent, a.since, a.until)
+        print("run log:", rec["summary"])
+        if rec["spring_glen_detail"]:
+            print("  " + rec["spring_glen_detail"].replace("\n", "\n  "))
     from collections import Counter
     print("projects by spring_glen:", dict(Counter(p["spring_glen"] for p in projects)))
     print("wrote data/out/*.csv and docs/data.json")
