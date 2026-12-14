@@ -9,3 +9,4 @@ data/extracted/
 data/state.json
 data/runs.json
 data/extracted/*.bak
+data/public-names-ok.txt
