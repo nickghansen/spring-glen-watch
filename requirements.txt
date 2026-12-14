@@ -1,0 +1,4 @@
+anthropic>=2.21
+shapely>=2.2
+pypdf>=6
+openpyxl>=3.1
