@@ -36,6 +36,14 @@ sheet in place (same link): upload the .xlsx to Drive as a temporary Google
 Sheet, copy its four tabs into the main sheet, delete the old tabs and rename
 the copies. The sheet keeps applicant names; the public map does not.
 
+## Monthly automation
+
+A Claude desktop scheduled task ("spring-glen-monthly", 8am on the 10th) runs
+`tools/monthly.py --push`, refreshes the sheet as above, and emails a
+board-update draft. `monthly.py` holds back the map push if an applicant's
+name shows up in `docs/data.json`; reviewed business names go in
+`data/public-names-ok.txt` (local).
+
 ## How "in Spring Glen" is decided
 
 `docs/spring-glen.geojson` is built by `tools/build_boundary.py` from Census
