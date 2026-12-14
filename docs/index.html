@@ -79,7 +79,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
 const markers = {};
 let data, tab = 'projects', selected = null;
 
-Promise.all(['spring-glen.geojson', 'town-line.geojson', 'data.json'].map(f => fetch(f).then(r => r.json())))
+Promise.all(['spring-glen.geojson', 'town-line.geojson', 'data.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.json())))
 .then(([sg, line, d]) => {
   data = d;
   const sgl = L.geoJSON(sg, {style: {color:'#2563eb', weight:2.5, fillOpacity:0.06}}).addTo(map);
