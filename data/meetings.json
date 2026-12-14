@@ -1,1099 +1,2218 @@
 [
  {
+  "event_id": "government/commissions/planning_and_zoning_commission:2025-12-01:Regular Meeting / Public Hearing",
+  "date": "2025-12-01",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "a1b488bcfde7",
+    "posted": "2026-01-06",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2025/PZ%20Min%2012-01-25%20(APPROVED).pdf?t=202601061113150"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/P&Z%20ag%2012.1.2025.pdf?t=202511251648320",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
   "event_id": 6013,
   "date": "2025-12-03",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11404,
     "posted": "2025-12-11",
-    "name": "IWC 12.3.25 Minutes (Revised)"
+    "name": "IWC 12.3.25 Minutes (Revised)",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11404,plainText=false)"
    }
   ],
   "agenda_file_id": 11339,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 5961,
   "date": "2025-12-09",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11447,
     "posted": "2025-12-15",
-    "name": "12.9.25 Economic Development Commission"
+    "name": "12.9.25 Economic Development Commission",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11447,plainText=false)"
    }
   ],
   "agenda_file_id": 11373,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 6577,
   "date": "2025-12-09",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11454,
     "posted": "2025-12-16",
-    "name": "PZC 12.9.25 Minutes"
+    "name": "PZC 12.9.25 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11454,plainText=false)"
    }
   ],
   "agenda_file_id": 11360,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2025-12-17:Regular Meeting / Public Hearing",
+  "date": "2025-12-17",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "7ee6000e1604",
+    "posted": "2026-01-29",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2025/IW%20minutes%2012-17-25%20(APPROVED).pdf?t=202601291034090"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2025/IW%20ag%2012.17.2025.pdf?t=202512151507220",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 6594,
   "date": "2025-12-18",
   "category_id": 61,
   "name": "Zoning Board of Appeals--CANCELED",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 11432,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2025-12-18:Cancelled",
+  "date": "2025-12-18",
+  "name": "Cancelled",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7619,
   "date": "2025-12-20",
   "category_id": 47,
   "name": "Site Inspection: 160 Hartford Turnpike",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11476,
     "posted": "2025-12-22",
-    "name": "IWC 25-1270: 160 Hartford Turnpike\u2014Site Inspection Report"
+    "name": "IWC 25-1270: 160 Hartford Turnpike\u2014Site Inspection Report",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11476,plainText=false)"
    }
   ],
   "agenda_file_id": 11475,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-01-05:Regular Meeting / Public Hearing",
+  "date": "2026-01-05",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "90a9d473efa3",
+    "posted": "2026-02-03",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2001-05-26%20(APPROVED).pdf?t=202602031530230"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/P&Z%20ag%201.5.2026.pdf?t=202601021232010",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7552,
   "date": "2026-01-07",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11562,
     "posted": "2026-01-14",
-    "name": "IWC 1.7.26 Minutes"
+    "name": "IWC 1.7.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11562,plainText=false)"
    }
   ],
   "agenda_file_id": 11490,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7707,
   "date": "2026-01-13",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11745,
     "posted": "2026-02-17",
-    "name": "Economic Development Committee Regular Meeting Amended Minutes - January 13, 2026"
+    "name": "Economic Development Committee Regular Meeting Amended Minutes - January 13, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11745,plainText=false)"
    }
   ],
   "agenda_file_id": 11532,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7590,
   "date": "2026-01-13",
   "category_id": 51,
   "name": "CANCELED--Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 11524,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7876,
   "date": "2026-01-15",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 11523,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-01-15:CANCELLED",
+  "date": "2026-01-15",
+  "name": "CANCELLED",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/economic_development_commission:2026-01-22:Regular Meeting",
+  "date": "2026-01-22",
+  "name": "Regular Meeting",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "aa9af0ab3202",
+    "posted": "2026-04-30",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Economic%20Development%20Commission/2026/EDC%20MINUTES%20APPROVED%20JANUARY%2022,%202026.pdf?t=202604301608010"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Economic%20Development%20Commission/2026/EDC%20Agenda%20January%2022,%202026.pdf?t=202601211049580",
+  "board": "Economic Development",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7591,
   "date": "2026-01-27",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11649,
     "posted": "2026-02-03",
-    "name": "PZC 1.27.26 Minutes"
+    "name": "PZC 1.27.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11649,plainText=false)"
    }
   ],
   "agenda_file_id": 11609,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-01-28:Regular Meeting / Public Hearing",
+  "date": "2026-01-28",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "5edfcc555245",
+    "posted": "2026-03-27",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20minutes%2001.28.26%20(APPROVED).pdf?t=202603271019060"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20ag%201.28.2026.pdf?t=202601231624550",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-02-02:Regular Meeting / Public Hearing",
+  "date": "2026-02-02",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "8d355111cf66",
+    "posted": "2026-03-03",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2002-02-26%20(APPROVED.pdf?t=202603031148530"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20ag%202.2.2026.pdf?t=202601301313160",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7553,
   "date": "2026-02-04",
   "category_id": 47,
   "name": "CANCELED\u2014Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 11629,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7708,
   "date": "2026-02-10",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11744,
     "posted": "2026-02-17",
-    "name": "Economic Development Commission Regular Meeting Minutes - February 10, 2026"
+    "name": "Economic Development Commission Regular Meeting Minutes - February 10, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11744,plainText=false)"
    }
   ],
   "agenda_file_id": 11664,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8091,
   "date": "2026-02-10",
   "category_id": 51,
   "name": "Planning and Zoning Commission Annual Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11728,
     "posted": "2026-02-13",
-    "name": "PZC 2.10.26 Annual Meeting Minutes"
+    "name": "PZC 2.10.26 Annual Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11728,plainText=false)"
    }
   ],
   "agenda_file_id": 11727,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7592,
   "date": "2026-02-10",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 11758,
     "posted": "2026-02-19",
-    "name": "PZC 2.10.26 Regular Meeting Minutes"
+    "name": "PZC 2.10.26 Regular Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11758,plainText=false)"
    }
   ],
   "agenda_file_id": 11653,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7877,
   "date": "2026-02-19",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 11730,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-02-19:Regular Meeting / Public Hearing",
+  "date": "2026-02-19",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "d99c78ce261e",
+    "posted": "2026-03-23",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20Minutes%2002.19.26%20(APPROVED).pdf?t=202603231047490"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20AG%202.19.2026.pdf?t=202602131622100",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7593,
   "date": "2026-02-24",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 12799,
     "posted": "2026-03-04",
-    "name": "PZC 2.24.26 Meeting Minutes"
+    "name": "PZC 2.24.26 Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12799,plainText=false)"
    }
   ],
   "agenda_file_id": 12767,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-02-25:Regular Meeting / Public Hearing",
+  "date": "2026-02-25",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "411054522db5",
+    "posted": "2026-03-27",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20minutes%2002.25.26%20(APPROVED).pdf?t=202603271019430"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20AG%202.25.26%20Rev.pdf?t=202602241217240",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-03-02:Regular Meeting / Public Hearing",
+  "date": "2026-03-02",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "63f3617c2951",
+    "posted": "2026-04-07",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/P&Z%20Min%2003-02-26%20APPROVED).pdf?t=202604071558300"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20ag%203.2.2026.pdf?t=202602271537380",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7554,
   "date": "2026-03-04",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 12852,
     "posted": "2026-03-11",
-    "name": "IWC 3.4.26 Minutes"
+    "name": "IWC 3.4.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12852,plainText=false)"
    }
   ],
   "agenda_file_id": 12801,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7709,
   "date": "2026-03-10",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 12888,
     "posted": "2026-03-17",
-    "name": "Economic Development Commission Minutes March 10th, 2026"
+    "name": "Economic Development Commission Minutes March 10th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12888,plainText=false)"
    }
   ],
   "agenda_file_id": 12831,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7594,
   "date": "2026-03-10",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 12886,
     "posted": "2026-03-17",
-    "name": "PZC 3.10.26 Minutes"
+    "name": "PZC 3.10.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12886,plainText=false)"
    }
   ],
   "agenda_file_id": 12804,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7878,
   "date": "2026-03-19",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 12929,
     "posted": "2026-03-26",
-    "name": "ZBA 3.19.26 Minutes"
+    "name": "ZBA 3.19.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12929,plainText=false)"
    }
   ],
   "agenda_file_id": 12873,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-03-19:Regular Meeting / Public Hearing",
+  "date": "2026-03-19",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "0cd2b580ce2c",
+    "posted": "2026-05-22",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20Minutes%203.19.26%20(APPROVED).pdf?t=202605221245210"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20ag%203.19.26.pdf?t=202603170917400",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7595,
   "date": "2026-03-24",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 12988,
     "posted": "2026-04-10",
-    "name": "PZC 3.24.26 Minutes"
+    "name": "PZC 3.24.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12988,plainText=false)"
    }
   ],
   "agenda_file_id": 12911,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8261,
   "date": "2026-03-25",
   "category_id": 47,
   "name": "Site Inspection: IWC 26-1271 (Benham and Treadwell Street Sidewalks)",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 12872,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-03-25:Regular Meeting / Public Hearing",
+  "date": "2026-03-25",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "3fe6a0b65011",
+    "posted": "2026-04-23",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20minutes%2003-25-26%20(APPROVED).pdf?t=202604231111290"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20AG%203.25.2026.pdf?t=202603241610130",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-04-06:Regular Meeting / Public Hearing",
+  "date": "2026-04-06",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "3c428f3f649f",
+    "posted": "2026-05-06",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2004-06-26%20(APPROVED).pdf?t=202605061100410"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/P&Z%20ag%204.6.2026.pdf?t=202604011108280",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7555,
   "date": "2026-04-08",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13032,
     "posted": "2026-04-17",
-    "name": "IWC 4.8.26 Minutes"
+    "name": "IWC 4.8.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13032,plainText=false)"
    }
   ],
   "agenda_file_id": 12952,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7710,
   "date": "2026-04-14",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13241,
     "posted": "2026-05-18",
-    "name": "Approved Amended Minutes \u2014 Economic Development Commission Regular Meeting Minutes April 14th, 2026"
+    "name": "Approved Amended Minutes \u2014 Economic Development Commission Regular Meeting Minutes April 14th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13241,plainText=false)"
    }
   ],
   "agenda_file_id": 12989,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7596,
   "date": "2026-04-14",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13000,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7879,
   "date": "2026-04-16",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": null,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-04-16:CANCELLED",
+  "date": "2026-04-16",
+  "name": "CANCELLED",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20PH%204-16-2026%20Cancellation.pdf?t=202604061313530",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-04-22:Regular Meeting",
+  "date": "2026-04-22",
+  "name": "Regular Meeting",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "b7ad2b602af1",
+    "posted": "2026-08-28",
+    "url": "https://www.northhaven-ct.gov/IW%20minutes%2004-22-26%20(APPROVED).pdf?t=202608281324580"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20AG%204.22.2026.pdf?t=202604211016540",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/economic_development_commission:2026-04-23:Regular Meeting",
+  "date": "2026-04-23",
+  "name": "Regular Meeting",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "3675ecca3443",
+    "posted": "2026-07-28",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Economic%20Development%20Commission/2026/EDC%20MINUTES%20APPROVED%204.%2023,%202026.pdf?t=202607281225070"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Economic%20Development%20Commission/2026/EDC%20Agenda%20April%2023,%202026.pdf?t=202604211654100",
+  "board": "Economic Development",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7597,
   "date": "2026-04-28",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13141,
     "posted": "2026-05-05",
-    "name": "PZC 4.28.26 Minutes"
+    "name": "PZC 4.28.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13141,plainText=false)"
    }
   ],
   "agenda_file_id": 13067,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-05-04:Regular Meeting / Public Hearing",
+  "date": "2026-05-04",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "2e9920afc4ec",
+    "posted": "2026-06-02",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2005-04-26%20(APPROVED).pdf?t=202606021713370"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20ag%205.4.2026.pdf?t=202605011435220",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7556,
   "date": "2026-05-06",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13209,
     "posted": "2026-05-13",
-    "name": "IWC 5.6.26 Minutes"
+    "name": "IWC 5.6.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13209,plainText=false)"
    }
   ],
   "agenda_file_id": 13108,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7711,
   "date": "2026-05-12",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13243,
     "posted": "2026-05-18",
-    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 May 12th, 2026"
+    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 May 12th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13243,plainText=false)"
    }
   ],
   "agenda_file_id": 13182,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7598,
   "date": "2026-05-12",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13270,
     "posted": "2026-05-21",
-    "name": "PZC 5.12.26 Minutes"
+    "name": "PZC 5.12.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13270,plainText=false)"
    }
   ],
   "agenda_file_id": 13157,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8377,
   "date": "2026-05-20",
   "category_id": 47,
   "name": "Site Inspection: IWC 26-1272 (275 Mount Carmel Avenue)",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13204,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7880,
   "date": "2026-05-21",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13283,
     "posted": "2026-05-28",
-    "name": "ZBA 5.21.26 Minutes"
+    "name": "ZBA 5.21.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13283,plainText=false)"
    }
   ],
   "agenda_file_id": 13245,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-05-21:Regular Meeting / Public Hearing",
+  "date": "2026-05-21",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "71901d5a169d",
+    "posted": "2026-07-17",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20Minutes%205.21.26%20(APPROVED).pdf?t=202607171332040"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20ag%205.21.2026.pdf?t=202605191300490",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7599,
   "date": "2026-05-26",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13316,
     "posted": "2026-06-03",
-    "name": "PZC 5.26.26 Minutes"
+    "name": "PZC 5.26.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13316,plainText=false)"
    }
   ],
   "agenda_file_id": 13274,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8378,
   "date": "2026-05-27",
   "category_id": 47,
   "name": "Site Inspection: IWC 26-1273 (1605 Sherman Avenue)",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13205,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-05-27:Regular Meeting / Public Hearing- CANCEL",
+  "date": "2026-05-27",
+  "name": "Regular Meeting / Public Hearing- CANCELLED",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 8387,
   "date": "2026-05-28",
   "category_id": 47,
   "name": "Site Inspection: RWA de minmis requests at the Lake Whitney Upper Basin (0 Connolly Parkway)",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13258,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-06-01:Regular Meeting / Public Hearing",
+  "date": "2026-06-01",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "e1ebd4ce3610",
+    "posted": "2026-08-19",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2006-01-26%20(APPROVED).pdf?t=202608191608370"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20AG%206.1.2026.pdf?t=202605281446480",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7557,
   "date": "2026-06-03",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13375,
     "posted": "2026-06-15",
-    "name": "IWC 6.3.26 Minutes (Revised)"
+    "name": "IWC 6.3.26 Minutes (Revised)",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13375,plainText=false)"
    }
   ],
   "agenda_file_id": 13278,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7712,
   "date": "2026-06-09",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13360,
     "posted": "2026-06-11",
-    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 June 9th, 2026"
+    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 June 9th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13360,plainText=false)"
    }
   ],
   "agenda_file_id": 13327,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7600,
   "date": "2026-06-09",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13384,
     "posted": "2026-06-16",
-    "name": "PZC 6.9.26 Minutes"
+    "name": "PZC 6.9.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13384,plainText=false)"
    }
   ],
   "agenda_file_id": 13319,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7881,
   "date": "2026-06-18",
   "category_id": 61,
   "name": "CANCELED: Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13393,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-06-18:Cancelled",
+  "date": "2026-06-18",
+  "name": "Cancelled",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7601,
   "date": "2026-06-23",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13424,
     "posted": "2026-06-30",
-    "name": "PZC 6.23.26 Public Hearing and Regular Meeting Minutes"
+    "name": "PZC 6.23.26 Public Hearing and Regular Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13424,plainText=false)"
    }
   ],
   "agenda_file_id": 13399,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8411,
   "date": "2026-06-24",
   "category_id": 47,
   "name": "Site Inspection: IWC 26-1274\u2014555 Sherman Avenue",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13363,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-06-24:Regular Meeting CANCELLED",
+  "date": "2026-06-24",
+  "name": "Regular Meeting CANCELLED",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-06-29:Special Meeting",
+  "date": "2026-06-29",
+  "name": "Special Meeting",
+  "canceled": false,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/Notice%20and%20Agenda%20of%20June%2029%202026%20Planning%20and%20Zoning%20Commission%20Special%20Meeting.pdf?t=202606261310440",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7558,
   "date": "2026-07-01",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13638,
     "posted": "2026-08-06",
-    "name": "IWC 7.1.26 Minutes (Amended)"
+    "name": "IWC 7.1.26 Minutes (Amended)",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13638,plainText=false)"
    }
   ],
   "agenda_file_id": 13416,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-07-06:Regular Meeting / Public Hearing",
+  "date": "2026-07-06",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "243bf0efb9c6",
+    "posted": "2026-08-05",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2007-06-26%20(APPROVED).pdf?t=202608051510070"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/PZ%20AG%207.6.2026.pdf?t=202607021643390",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7713,
   "date": "2026-07-14",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13581,
     "posted": "2026-07-28",
-    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 July 14th, 2026"
+    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 July 14th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13581,plainText=false)"
    }
   ],
   "agenda_file_id": 13486,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7603,
   "date": "2026-07-14",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13528,
     "posted": "2026-07-21",
-    "name": "PZC 7.14.26 Public Hearing and Regular Meeting Minutes"
+    "name": "PZC 7.14.26 Public Hearing and Regular Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13528,plainText=false)"
    }
   ],
   "agenda_file_id": 13490,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7882,
   "date": "2026-07-16",
   "category_id": 61,
   "name": "CANCELED: Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13485,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-07-16:Regular Meeting",
+  "date": "2026-07-16",
+  "name": "Regular Meeting",
+  "canceled": false,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/ZBA%20AG%207.16.2026.pdf?t=202607151630160",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-07-22:Regular Meeting Cancelled",
+  "date": "2026-07-22",
+  "name": "Regular Meeting Cancelled",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/economic_development_commission:2026-07-23:Regular Meeting",
+  "date": "2026-07-23",
+  "name": "Regular Meeting",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "9df9483b3dc6",
+    "posted": "2026-07-29",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Economic%20Development%20Commission/2026/EDC%20MINUTES%20DRAFT%20JULY%2023,%202026.pdf?t=202607291351470"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Economic%20Development%20Commission/2026/EDC%20Agenda%20July%2023,%202026.pdf?t=202607220838280",
+  "board": "Economic Development",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7604,
   "date": "2026-07-28",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13683,
     "posted": "2026-08-12",
-    "name": "PZC 7.28.26 Public Hearing and Regular Meeting Minutes (Amended)"
+    "name": "PZC 7.28.26 Public Hearing and Regular Meeting Minutes (Amended)",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13683,plainText=false)"
    }
   ],
   "agenda_file_id": 13546,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-08-03:Regular Meeting / Public Hearing",
+  "date": "2026-08-03",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "b7946d9dcdf3",
+    "posted": "2026-09-15",
+    "url": "https://www.northhaven-ct.gov/P&Z%20Min%2008-03-26%20(APPROVED).pdf?t=202609150943580"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20AG%208.3.2026.pdf?t=202607311422220",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7559,
   "date": "2026-08-05",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13780,
     "posted": "2026-08-27",
-    "name": "IWC 8.5.26 Minutes (Revised)"
+    "name": "IWC 8.5.26 Minutes (Revised)",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13780,plainText=false)"
    }
   ],
   "agenda_file_id": 13599,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7714,
   "date": "2026-08-11",
   "category_id": 39,
   "name": "**CANCELLED \u2014 Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": null,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7605,
   "date": "2026-08-11",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13716,
     "posted": "2026-08-18",
-    "name": "PZC 8.11.26 Minutes"
+    "name": "PZC 8.11.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13716,plainText=false)"
    }
   ],
   "agenda_file_id": 13660,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7883,
   "date": "2026-08-20",
   "category_id": 61,
   "name": "CANCELED\u2014Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13746,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-08-20:Special Meeting",
+  "date": "2026-08-20",
+  "name": "Special Meeting",
+  "canceled": false,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/Notice%20and%20Agenda%20of%20August%2020%202026%20North%20Haven%20Planning%20and%20Zoning%20Commission%20Remote%20Special%20Meeting.pdf?t=202608191605290",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-08-20:Meeting Cancelled",
+  "date": "2026-08-20",
+  "name": "Meeting Cancelled",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-08-26:Public Hearing/Meeting",
+  "date": "2026-08-26",
+  "name": "Public Hearing/Meeting",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "217ece464712",
+    "posted": "2026-09-25",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20minutes%2008-26-26%20(APPROVED)%20(003).pdf?t=202609251512570"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20AG%208.26.2026.pdf?t=202608250952340",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 8546,
   "date": "2026-09-01",
   "category_id": 51,
   "name": "Planning & Zoning Commission Special Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13800,
     "posted": "2026-09-02",
-    "name": "Site Walk Write-Up"
+    "name": "Site Walk Write-Up",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13800,plainText=false)"
    }
   ],
   "agenda_file_id": 13788,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7560,
   "date": "2026-09-02",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13858,
     "posted": "2026-09-09",
-    "name": "IWC 9.2.26 Regular Meeting Minutes"
+    "name": "IWC 9.2.26 Regular Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13858,plainText=false)"
    }
   ],
   "agenda_file_id": 13777,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8544,
   "date": "2026-09-03",
   "category_id": 61,
   "name": "Zoning Board of Appeals Special Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13865,
     "posted": "2026-09-10",
-    "name": "ZBA 9.3.26 Minutes"
+    "name": "ZBA 9.3.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13865,plainText=false)"
    }
   ],
   "agenda_file_id": 13773,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7715,
   "date": "2026-09-08",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 13906,
     "posted": "2026-09-15",
-    "name": "Economic Development Commission, Regular Meeting \u2014 September 8th, 2026"
+    "name": "Economic Development Commission, Regular Meeting \u2014 September 8th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13906,plainText=false)"
    }
   ],
   "agenda_file_id": 13828,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7607,
   "date": "2026-09-08",
   "category_id": 51,
   "name": "CANCELED: Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13832,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-09-14:Regular Meeting / Public Hearing",
+  "date": "2026-09-14",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "9c00afd7d59b",
+    "posted": "2026-10-07",
+    "url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/PZ%20Min%2009-14-26%20(APPROVED).pdf?t=202610070922240"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/P&Z%20AG%209.14.2026.pdf?t=202609111132550",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7884,
   "date": "2026-09-17",
   "category_id": 61,
   "name": "CANCELED: Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13831,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-09-17:Regular Meeting / Public Hearing",
+  "date": "2026-09-17",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "8b9d1d84db3a",
+    "posted": "2026-10-16",
+    "url": "https://www.northhaven-ct.gov/ZBA%20Minutes%2009.17.26%20(APPROVED).pdf?t=202610161245350"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20AG%209.17.2026.pdf?t=202609161149010",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7608,
   "date": "2026-09-22",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14059,
     "posted": "2026-10-05",
-    "name": "PZC 9.22.26 Regular Meeting Minutes"
+    "name": "PZC 9.22.26 Regular Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14059,plainText=false)"
    }
   ],
   "agenda_file_id": 13916,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-09-23:MEETING/PUBLIC HEARING CONTINUED",
+  "date": "2026-09-23",
+  "name": "MEETING/PUBLIC HEARING CONTINUED",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "2193d1d32898",
+    "posted": "2026-10-29",
+    "url": "https://www.northhaven-ct.gov/IW%20minutes%2009-23-26%20(APPROVED).pdf?t=202610291558260"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Inland%20Wetlands%20Commission/2026/IW%20AG%209.23.2026.pdf?t=202609221422430",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 8553,
   "date": "2026-09-24",
   "category_id": 47,
   "name": "Inland Wetlands Commission: Site Inspection\u2014Pardee Brook Diversion Channel (2623 Dixwell Avenue )",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13902,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8554,
   "date": "2026-10-01",
   "category_id": 47,
   "name": "Inland Wetlands Commission: Site Inspection\u2014Hamden Hills Drive Bridge over Shepard Brook",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 13903,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-10-05:Reg Meeting /Continuance of Public Heari",
+  "date": "2026-10-05",
+  "name": "Reg Meeting /Continuance of Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "a5808cedd9bf",
+    "posted": "2026-11-10",
+    "url": "https://www.northhaven-ct.gov/PZ%20Min%2010-05-26%20(APPROVED).pdf?t=202611101242230"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Planning%20and%20Zoning%20Commission/2026/P&Z%20AG%2010.5.2026.pdf?t=202610021632270",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7561,
   "date": "2026-10-07",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14110,
     "posted": "2026-10-14",
-    "name": "IWC 10.7.26 Minutes"
+    "name": "IWC 10.7.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14110,plainText=false)"
    }
   ],
   "agenda_file_id": 14026,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7716,
   "date": "2026-10-13",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14155,
     "posted": "2026-10-20",
-    "name": "Economic Development Commission, Regular Meeting \u2014 October 13th, 2026"
+    "name": "Economic Development Commission, Regular Meeting \u2014 October 13th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14155,plainText=false)"
    }
   ],
   "agenda_file_id": 14096,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7609,
   "date": "2026-10-13",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14150,
     "posted": "2026-10-20",
-    "name": "PZC 10.13.26 Regular Meeting Minutes"
+    "name": "PZC 10.13.26 Regular Meeting Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14150,plainText=false)"
    }
   ],
   "agenda_file_id": 14068,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7885,
   "date": "2026-10-15",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14151,
     "posted": "2026-10-20",
-    "name": "ZBA 10.15.26 Minutes"
+    "name": "ZBA 10.15.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14151,plainText=false)"
    }
   ],
   "agenda_file_id": 14088,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-10-15:Regular Meeting / Public Hearing",
+  "date": "2026-10-15",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "248d269a6887",
+    "posted": "2026-11-28",
+    "url": "https://www.northhaven-ct.gov/ZBA%20Minutes%2010.15.26%20(APPROVED).pdf?t=202611281334050"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/Document%20Center/Public%20Meetings/Zoning%20Board%20of%20Appeals/2026/ZBA%20AG%2010.15.2026.pdf?t=202610141245150",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/economic_development_commission:2026-10-22:Cancelled",
+  "date": "2026-10-22",
+  "name": "Cancelled",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Economic Development",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7610,
   "date": "2026-10-27",
   "category_id": 51,
   "name": "CANCELED: Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": null,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-10-28:Regular Meeting / Public Hearing",
+  "date": "2026-10-28",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/IW%20AG%2010.28.2026.pdf?t=202610271500460",
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7562,
   "date": "2026-11-04",
   "category_id": 47,
   "name": "CANCELED\u2014Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": null,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-11-09:Regular Meeting Canceled and Rescheduled",
+  "date": "2026-11-09",
+  "name": "Regular Meeting Canceled and Rescheduled as Special Mtg (see below)",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-11-09:Special Meeting/Public Hearing",
+  "date": "2026-11-09",
+  "name": "Special Meeting/Public Hearing",
+  "canceled": false,
+  "minutes": [
+   {
+    "file_id": "5ae2491d1bd8",
+    "posted": "2026-12-08",
+    "url": "https://www.northhaven-ct.gov/PZ%20Min%2011-09-26%20(APPROVED).pdf?t=202612081608450"
+   }
+  ],
+  "agenda_url": "https://www.northhaven-ct.gov/PZ%20AG%2011.9.2026.pdf?t=202611061232060",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7717,
   "date": "2026-11-10",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14301,
     "posted": "2026-11-17",
-    "name": "Economic Development Commission, Regular Meeting \u2014 November 10th, 2026"
+    "name": "Economic Development Commission, Regular Meeting \u2014 November 10th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14301,plainText=false)"
    }
   ],
   "agenda_file_id": 14250,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7611,
   "date": "2026-11-10",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14306,
     "posted": "2026-11-17",
-    "name": "PZC 11.10.26 Minutes"
+    "name": "PZC 11.10.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14306,plainText=false)"
    }
   ],
   "agenda_file_id": 14230,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/inland_wetlands_commission:2026-11-18:Cancelled",
+  "date": "2026-11-18",
+  "name": "Cancelled",
+  "canceled": true,
+  "minutes": [],
+  "agenda_url": null,
+  "board": "Inland Wetlands",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7886,
   "date": "2026-11-19",
   "category_id": 61,
   "name": "Zoning Board of Appeals Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14411,
     "posted": "2026-11-27",
-    "name": "ZBA 11.19.26 Minutes"
+    "name": "ZBA 11.19.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14411,plainText=false)"
    }
   ],
   "agenda_file_id": 14289,
+  "board": "Zoning Board of Appeals",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Zoning Board of Appeals"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/public_meetings/zoning_board_of_appeals:2026-11-19:Regular Meeting / Public Hearing",
+  "date": "2026-11-19",
+  "name": "Regular Meeting / Public Hearing",
+  "canceled": false,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/ZBA%20AG%2011.19.2026.pdf?t=202611181206140",
+  "board": "Zoning Board of Appeals",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7612,
   "date": "2026-11-24",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14424,
     "posted": "2026-12-01",
-    "name": "PZC 11.24.26 Minutes"
+    "name": "PZC 11.24.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14424,plainText=false)"
    }
   ],
   "agenda_file_id": 14311,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7563,
   "date": "2026-12-02",
   "category_id": 47,
   "name": "Inland Wetlands Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14490,
     "posted": "2026-12-09",
-    "name": "IWC 12.2.26 Minutes"
+    "name": "IWC 12.2.26 Minutes",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14490,plainText=false)"
    }
   ],
   "agenda_file_id": 14417,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
+ },
+ {
+  "event_id": "government/commissions/planning_and_zoning_commission:2026-12-07:Regular Meeting / Public Hearing (CONTIN",
+  "date": "2026-12-07",
+  "name": "Regular Meeting / Public Hearing (CONTINUED)",
+  "canceled": false,
+  "minutes": [],
+  "agenda_url": "https://www.northhaven-ct.gov/PZ%20AG%2012.7.2026.pdf?t=202612041528000",
+  "board": "Planning & Zoning",
+  "town": "North Haven",
+  "key": "northhaven",
+  "code": "NHV",
+  "source": "revize",
+  "tenant": null
  },
  {
   "event_id": 7718,
   "date": "2026-12-08",
   "category_id": 39,
   "name": "Economic Development Commission Regular Meeting",
+  "canceled": false,
   "minutes": [
    {
     "file_id": 14497,
     "posted": "2026-12-10",
-    "name": "Economic Development Commission, Regular Meeting Minutes  \u2014 December 8th, 2026"
+    "name": "Economic Development Commission, Regular Meeting Minutes  \u2014 December 8th, 2026",
+    "url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14497,plainText=false)"
    }
   ],
   "agenda_file_id": 14445,
+  "board": "Economic Development",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Economic Development"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 7613,
   "date": "2026-12-08",
   "category_id": 51,
   "name": "Planning & Zoning Commission Regular Meeting",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": 14439,
+  "board": "Planning & Zoning",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Planning & Zoning"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  },
  {
   "event_id": 8631,
   "date": "2026-12-13",
   "category_id": 47,
   "name": "Inland Wetlands Commission: Site Inspection at 560 Newhall Street (IWC #26-1277)",
+  "canceled": false,
   "minutes": [],
   "agenda_file_id": null,
+  "board": "Inland Wetlands",
   "town": "Hamden",
-  "tenant": "hamdenct",
-  "board": "Inland Wetlands"
+  "key": "hamdenct",
+  "code": "HAM",
+  "source": "civicclerk",
+  "tenant": "hamdenct"
  }
 ]

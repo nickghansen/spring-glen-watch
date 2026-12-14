@@ -1,7 +1,7 @@
 # Spring Glen land-use watch
 
-Pulls Hamden land-use board minutes (Planning & Zoning, ZBA, Inland Wetlands,
-Economic Development), extracts each application with Claude, flags those in or
+Pulls Hamden and North Haven land-use board minutes (Planning & Zoning, ZBA,
+Inland Wetlands, Economic Development), extracts each application with Claude, flags those in or
 near Spring Glen, links them into projects across boards, and writes:
 
 - `data/out/projects.csv`: one row per project (address-linked across boards)
@@ -21,6 +21,20 @@ Extraction is cached per minutes file in `data/extracted/`, so re-runs only
 pay for new minutes. Credentials: `ant auth login` or `ANTHROPIC_API_KEY`.
 
 Preview the map locally: `cd docs && python3 -m http.server 8000`.
+
+## Sources
+
+- Hamden: CivicClerk public API (`sgw/civicclerk.py`), minutes as plain text,
+  usually posted about a week after the meeting.
+- North Haven: board year pages on northhaven-ct.gov (`sgw/revize.py`), minutes
+  PDFs read with pypdf. Posted only once approved, so about a month behind.
+
+## Updating the Google Sheet
+
+`tools/to_xlsx.py` builds `data/out/spring-glen-watch.xlsx`. To refresh the
+sheet in place (same link): upload the .xlsx to Drive as a temporary Google
+Sheet, copy its four tabs into the main sheet, delete the old tabs and rename
+the copies. The sheet keeps applicant names; the public map does not.
 
 ## How "in Spring Glen" is decided
 

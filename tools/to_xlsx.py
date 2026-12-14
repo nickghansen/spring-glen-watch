@@ -25,34 +25,35 @@ LINK_FONT = Font(color="2563EB", underline="single")
 TABS = {
     "Projects": ("projects.csv", [
         ("Project ID", "project_id", 24, "text"), ("Spring Glen", "spring_glen", 11, "text"),
-        ("Address", "addresses", 30, "text"), ("Description", "description", 60, "wrap"),
+        ("Town", "town", 11, "text"), ("Address", "addresses", 30, "text"), ("Description", "description", 60, "wrap"),
         ("Applicant", "applicant", 22, "text"), ("Boards", "boards", 26, "text"),
         ("Current board", "current_board", 20, "text"), ("Status", "status", 18, "text"),
         ("Next step", "next_step", 45, "wrap"), ("Next date", "next_date", 11, "date"),
         ("First seen", "first_seen", 11, "date"), ("Last seen", "last_seen", 11, "date"),
-        ("App #", "app_numbers", 14, "text"), ("Town", "town", 9, "text"),
+        ("App #", "app_numbers", 14, "text"),
         ("Lat", "lat", 10, "num"), ("Lon", "lon", 11, "num")]),
     "Actions": ("actions.csv", [
-        ("Meeting date", "meeting_date", 11, "date"), ("Board", "board", 20, "text"),
-        ("Project ID", "project_id", 24, "text"), ("Spring Glen", "spring_glen", 11, "text"),
+        ("Meeting date", "meeting_date", 11, "date"), ("Town", "town", 11, "text"),
+        ("Board", "board", 20, "text"), ("Project ID", "project_id", 24, "text"), ("Spring Glen", "spring_glen", 11, "text"),
         ("App #", "app_number", 10, "text"), ("Type", "app_type", 22, "text"),
         ("Address", "addresses", 30, "text"), ("Action", "action", 18, "text"),
         ("Detail", "action_detail", 55, "wrap"), ("Next step", "next_step", 40, "wrap"),
         ("Next date", "next_date", 11, "date"), ("Related", "related_refs", 30, "wrap"),
-        ("Minutes", "minutes_link", 9, "link"), ("Town", "town", 9, "text")]),
+        ("Minutes", "minutes_link", 9, "link")]),
     "Meetings": ("meetings.csv", [
-        ("Meeting date", "meeting_date", 11, "date"), ("Board", "board", 20, "text"),
+        ("Meeting date", "meeting_date", 11, "date"), ("Town", "town", 11, "text"),
+        ("Board", "board", 20, "text"), ("Meeting", "meeting", 30, "wrap"),
         ("Minutes posted", "minutes_posted", 9, "text"), ("Posted on", "minutes_posted_on", 11, "date"),
         ("Items", "items", 7, "num"), ("Spring Glen items", "spring_glen_items", 9, "num"),
         ("Summary", "summary", 80, "wrap"), ("Minutes", "minutes_link", 9, "link"),
-        ("Extraction cost ($)", "cost_usd", 10, "money"), ("Town", "town", 9, "text")]),
+        ("Extraction cost ($)", "cost_usd", 10, "money")]),
 }
 
 ABOUT = [
     ("Spring Glen land-use watch", ""),
     ("Generated", dt.date.today().isoformat()),
-    ("Source", "Hamden CivicClerk portal (hamdenct.portal.civicclerk.com): minutes of Planning & Zoning, "
-               "Zoning Board of Appeals, Inland Wetlands, Economic Development."),
+    ("Source", "Minutes of Planning & Zoning, Zoning Board of Appeals, Inland Wetlands and Economic Development: "
+               "Hamden via its CivicClerk portal; North Haven via northhaven-ct.gov board pages (posted once approved)."),
     ("Extraction", "Items pulled from each set of minutes by Claude; check the minutes link before relying on a row."),
     ("Spring Glen: in", "Geocoded inside the boundary (Hartford Tpke, Skiff St, Lake Whitney / Mill River, "
                         "Waite St incl. Doren Ave), more than 20 m from the edge."),
@@ -98,7 +99,7 @@ def main(dest=OUT / "spring-glen-watch.xlsx"):
             cell.alignment = Alignment(vertical="center", wrap_text=True)
             ws.column_dimensions[get_column_letter(c)].width = width
         ws.cell(1, 1).comment = Comment(
-            f"Source: Hamden CivicClerk minutes, extracted by spring-glen-watch, {dt.date.today().isoformat()}", "sgw")
+            f"Source: Hamden (CivicClerk) and North Haven (northhaven-ct.gov) minutes, extracted by spring-glen-watch, {dt.date.today().isoformat()}", "sgw")
         sg_col = next((i for i, c in enumerate(cols, 1) if c[1] == "spring_glen"), None)
         for r, row in enumerate(rows, 2):
             for c, (_, field, _, kind) in enumerate(cols, 1):

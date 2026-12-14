@@ -1,6 +1,23 @@
 {
 "0 connolly pkwy|Hamden": null,
 "0 old coach hwy|Hamden": null,
+"10 bernhard rd|North Haven": [
+41.335122606517,
+-72.870388424411
+],
+"10 middletown ave|North Haven": null,
+"100 powdered metals dr|North Haven": [
+41.365672541898,
+-72.860920515987
+],
+"100 quinnipiac ave|North Haven": [
+41.347330754719,
+-72.863440312835
+],
+"101 washington ave|North Haven": [
+41.393987030542,
+-72.857525739677
+],
 "104 lincoln st|Hamden": [
 41.388181313827,
 -72.896808951888
@@ -13,9 +30,45 @@
 41.388229179242,
 -72.931497874491
 ],
+"117 washington ave unit 2|North Haven": [
+41.394742328667,
+-72.85674015455
+],
+"117 washington ave units 22 23|North Haven": [
+41.394742328667,
+-72.85674015455
+],
+"12 mcdermott rd|North Haven": [
+41.342196219395,
+-72.864064241071
+],
+"120 powdered metal dr|North Haven": [
+41.36551573245,
+-72.860976733689
+],
+"126 quinnipiac ave|North Haven": [
+41.348424855081,
+-72.862807028657
+],
+"130 montowese ave|North Haven": [
+41.351579204572,
+-72.85592402597
+],
 "131 leeder hill dr|Hamden": [
 41.34593546297,
 -72.923422753626
+],
+"139 middletown ave|North Haven": [
+41.342495479432,
+-72.86056125564
+],
+"140 shawmut ave|North Haven": [
+41.379997376349,
+-72.860371423584
+],
+"154 state st|North Haven": [
+41.382341620809,
+-72.876114213925
 ],
 "160 hartford tpke|Hamden": [
 41.342908455809,
@@ -25,17 +78,69 @@
 41.391488233563,
 -72.925075116283
 ],
+"1621 hartford tpke|North Haven": [
+41.399773357378,
+-72.872362272431
+],
+"163 quinnipiac ave|North Haven": [
+41.347283785787,
+-72.863301081942
+],
+"1630 hartford tpke|North Haven": [
+41.400299604692,
+-72.87218017021
+],
 "1666 whitney ave|Hamden": [
 41.359879997747,
 -72.90966494757
+],
+"1670 hartford tpke|North Haven": [
+41.402640839561,
+-72.870702992738
+],
+"17 jersey dr|North Haven": [
+41.343493156564,
+-72.841371327716
+],
+"171 mcdermott rd|North Haven": [
+41.339269731377,
+-72.871483667909
 ],
 "1795 paradise ave|Hamden": [
 41.409222185415,
 -72.929889721876
 ],
+"1862 hartford tpke|North Haven": [
+41.41393915151,
+-72.863673306102
+],
+"1872 hartford tpke|North Haven": [
+41.414523236861,
+-72.863294876493
+],
+"193 state st|North Haven": [
+41.378838536062,
+-72.879218211577
+],
 "1935 state st|Hamden": [
 41.334512718136,
 -72.900486499271
+],
+"195 mcdermott rd|North Haven": [
+41.338707849997,
+-72.871896420688
+],
+"198 state st|North Haven": [
+41.379431613483,
+-72.878271867185
+],
+"2 grasso ave|North Haven": [
+41.36749328874,
+-72.862783989361
+],
+"2 old orchard rd|North Haven": [
+41.364633247611,
+-72.893253858862
 ],
 "20 davis st|Hamden": [
 41.342120429941,
@@ -45,6 +150,21 @@
 41.360042936022,
 -72.914835304343
 ],
+"200 mcdermott rd|North Haven": [
+41.339227644491,
+-72.871692103471
+],
+"200 universal dr n|North Haven": [
+41.367003930034,
+-72.871638374464
+],
+"200 valley service rd|North Haven": null,
+"220 kings hwy|North Haven": [
+41.415101076736,
+-72.867042165127
+],
+"2319 whitney ave|North Haven": null,
+"256 quinnipiac ave|North Haven": null,
 "2623 dixwell ave|Hamden": [
 41.380984529458,
 -72.912425402986
@@ -53,9 +173,23 @@
 41.394093536337,
 -72.896779956107
 ],
+"27 dodge ave|North Haven": [
+41.421697897293,
+-72.843521992256
+],
+"27 falcon crest dr|North Haven": [
+41.380732900415,
+-72.888417706368
+],
 "275 mount carmel ave|Hamden": [
 41.421078229448,
 -72.896749926575
+],
+"277 state st|North Haven": null,
+"282 quinnipiac ave|North Haven": null,
+"29 overbrook rd|North Haven": [
+41.371333609996,
+-72.858420726961
 ],
 "2901 dixwell ave|Hamden": [
 41.382896461949,
@@ -65,9 +199,27 @@
 41.3528638224,
 -72.923002311515
 ],
+"30 montowese ave|North Haven": [
+41.350811327953,
+-72.864226750442
+],
+"300 elm st|North Haven": [
+41.2755985447,
+-72.952509020753
+],
+"301 state st unit 1|North Haven": null,
+"301 state st|North Haven": null,
 "305 spruce bank rd|Hamden": [
 41.41054738183,
 -72.892121224039
+],
+"315 washington ave|North Haven": [
+41.404088845045,
+-72.847357627196
+],
+"322 state st|North Haven": [
+41.371385253732,
+-72.886170079182
 ],
 "3360 whitney ave|Hamden": [
 41.416221586183,
@@ -77,11 +229,49 @@
 41.414615486158,
 -72.895297748691
 ],
+"356 old maple ave|North Haven": [
+41.367595116653,
+-72.853794733047
+],
+"370 sackett point rd|North Haven": [
+41.367500846907,
+-72.876134306997
+],
 "385 new rd|Hamden": [
 41.415176898689,
 -72.895437598392
 ],
+"392 washington ave|North Haven": [
+41.409492178051,
+-72.843384518887
+],
 "400 n st|Hamden": null,
+"400 universal dr n|North Haven": [
+41.354499710892,
+-72.871002091456
+],
+"401 ives st|North Haven": null,
+"409 washington ave|North Haven": [
+41.409924116635,
+-72.843248505755
+],
+"410 state st|North Haven": [
+41.364418276535,
+-72.887572876963
+],
+"411 universal dr n|North Haven": null,
+"414 state st|North Haven": [
+41.364202519988,
+-72.887598414977
+],
+"417 washington ave|North Haven": [
+41.410257988811,
+-72.843012766488
+],
+"419 washington ave|North Haven": [
+41.410344360723,
+-72.842959122291
+],
 "42 giles st|Hamden": [
 41.341316138298,
 -72.920425435726
@@ -90,17 +280,49 @@
 41.422814426238,
 -72.890288842423
 ],
+"425 washington ave|North Haven": [
+41.4106021295,
+-72.84278833821
+],
 "44 circular ave|Hamden": [
 41.348004590345,
 -72.934634065709
+],
+"448 washington ave unit c|North Haven": [
+41.411644606403,
+-72.841977810635
+],
+"448 washington ave|North Haven": [
+41.411644606403,
+-72.841977810635
+],
+"45 bradley st|North Haven": [
+41.415911003435,
+-72.836684354489
+],
+"45 quinnipiac ave units d e|North Haven": [
+41.33836132734,
+-72.864535553366
+],
+"4500 ridge rd|North Haven": [
+41.419152272109,
+-72.88094244225
 ],
 "466 putnam ave|Hamden": [
 41.344961500364,
 -72.931576213056
 ],
+"471 washington ave|North Haven": [
+41.412786732591,
+-72.84166181793
+],
 "475 mount carmel ave|Hamden": [
 41.423279116037,
 -72.887980747099
+],
+"485 washington ave|North Haven": [
+41.413523718704,
+-72.841474878136
 ],
 "486 wintergreen ave|Hamden": [
 41.360126101919,
@@ -130,18 +352,53 @@
 41.406939925559,
 -72.912946152571
 ],
+"56 grove rd|North Haven": [
+41.384952260116,
+-72.848201069128
+],
 "560 newhall st|Hamden": [
 41.340137042039,
 -72.926550526218
+],
+"565 washington ave unit 9|North Haven": null,
+"60 dodge ave|North Haven": [
+41.421778441422,
+-72.843325228812
+],
+"60 middletown ave|North Haven": null,
+"600 washington ave|North Haven": [
+41.42035038024,
+-72.839836496529
 ],
 "71 circular ave|Hamden": [
 41.348398938573,
 -72.934589054215
 ],
+"71 leonardo dr|North Haven": [
+41.382101939203,
+-72.870124710289
+],
+"77 elm st|North Haven": [
+41.383700592349,
+-72.863945858208
+],
 "8 broadway|Hamden": [
 41.402543875161,
 -72.893828111155
 ],
+"81 half mile rd|North Haven": [
+41.356902225532,
+-72.833143338912
+],
+"81 mcdermott rd|North Haven": [
+41.341888201331,
+-72.864742815145
+],
+"85 defco park rd|North Haven": [
+41.418656694055,
+-72.846721827297
+],
+"85 middletown ave|North Haven": null,
 "86 dessa dr|Hamden": [
 41.357019988356,
 -72.906618399561
@@ -149,5 +406,17 @@
 "9 lancelot way|Hamden": [
 41.43549242546,
 -72.933415701416
+],
+"92 state st|North Haven": [
+41.384230320427,
+-72.874891694121
+],
+"98 broadway|North Haven": [
+41.389581483341,
+-72.870317327056
+],
+"983 hartford tpke|North Haven": [
+41.364593252147,
+-72.893118623283
 ]
 }

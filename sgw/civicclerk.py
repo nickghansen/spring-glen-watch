@@ -44,8 +44,9 @@ def list_meetings(tenant, category_ids, since, until):
                 "date": e["startDateTime"][:10],
                 "category_id": e["categoryId"],
                 "name": e["eventName"],
-                "minutes": [{"file_id": f["fileId"], "posted": f["publishOn"][:10], "name": f["name"]}
-                            for f in minutes],
+                "canceled": False,
+                "minutes": [{"file_id": f["fileId"], "posted": f["publishOn"][:10], "name": f["name"],
+                             "url": file_url(tenant, f["fileId"])} for f in minutes],
                 "agenda_file_id": agenda[0]["fileId"] if agenda else None,
             })
         url = page.get("@odata.nextLink")

@@ -44,7 +44,7 @@
 <aside>
   <header>
     <h1>Spring Glen land-use watch</h1>
-    <div class="sub" id="asof">Hamden P&amp;Z, ZBA, Inland Wetlands, Economic Development minutes</div>
+    <div class="sub" id="asof">Hamden &amp; North Haven land-use board minutes</div>
     <div class="tabs"><button data-tab="projects" class="on">Projects</button><button data-tab="meetings">Meetings</button></div>
   </header>
   <div class="filters" id="filters">
@@ -115,9 +115,9 @@ function render() {
   const list = document.getElementById('list');
   document.getElementById('filters').style.display = tab === 'projects' ? '' : 'none';
   if (tab === 'meetings') {
-    list.innerHTML = `<table><tr><th>Date</th><th>Board</th><th>Minutes</th><th>Spring Glen items</th><th>Summary</th></tr>` +
-      data.meetings.map(m => `<tr><td>${fmt(m.meeting_date)}</td><td>${esc(m.board)}</td>
-        <td>${m.minutes_posted === 'Y' ? `<a href="${esc(m.minutes_link.split(' ')[0])}" target="_blank">posted ${esc(m.minutes_posted_on)}</a>` : 'not yet'}</td>
+    list.innerHTML = `<table><tr><th>Date</th><th>Town</th><th>Board</th><th>Minutes</th><th>Spring Glen items</th><th>Summary</th></tr>` +
+      data.meetings.map(m => `<tr><td>${fmt(m.meeting_date)}</td><td>${esc(m.town)}</td><td>${esc(m.board)}</td>
+        <td>${m.minutes_posted === 'Y' ? `<a href="${esc(m.minutes_link.split(' ')[0])}" target="_blank">posted ${esc(m.minutes_posted_on)}</a>` : (m.minutes_posted === 'canceled' ? 'canceled' : 'not yet')}</td>
         <td>${esc(m.spring_glen_items)}</td><td>${esc(m.summary)}</td></tr>`).join('') + `</table>`;
     for (const m of Object.values(markers)) m.addTo(map);
     return;
@@ -127,7 +127,7 @@ function render() {
   list.innerHTML = v.length ? v.map(p => `<div class="card" data-id="${esc(p.project_id)}">
       <div class="t">${esc(title(p))}</div>
       <div><span class="pill ${OPEN(p.status)}">${esc(LABEL(p.status))}</span>
-        <span class="m">${esc(p.boards)} · ${fmt(p.last_seen)}</span></div>
+        <span class="m">${esc(p.town)} ${esc(p.boards)} · ${fmt(p.last_seen)}</span></div>
       <div class="m">${esc(p.description)}</div>
       ${p.next_step ? `<div class="m"><b>Next:</b> ${esc(p.next_step)}${p.next_date ? ' (' + fmt(p.next_date) + ')' : ''}</div>` : ''}
       ${p.lat == null ? '<div class="m"><i>Not on map: address could not be located</i></div>' : ''}

@@ -7,16 +7,30 @@ EXTRACTED = DATA / "extracted"  # Claude extraction results (JSON), one per file
 OUT = DATA / "out"              # CSVs for the sheet
 DOCS = ROOT / "docs"            # GitHub Pages site (map)
 
-# Boards to watch, per town. Only Hamden (CivicClerk) is wired up so far.
+# Boards to watch, per town. "key" prefixes cached files and project ids.
 TOWNS = {
     "Hamden": {
         "source": "civicclerk",
+        "key": "hamdenct",
+        "code": "HAM",
         "tenant": "hamdenct",
         "boards": {
             51: "Planning & Zoning",
             61: "Zoning Board of Appeals",
             47: "Inland Wetlands",
             39: "Economic Development",
+        },
+    },
+    "North Haven": {
+        "source": "revize",
+        "key": "northhaven",
+        "code": "NHV",
+        "base": "https://www.northhaven-ct.gov/",
+        "boards": {
+            "government/commissions/planning_and_zoning_commission": "Planning & Zoning",
+            "government/public_meetings/zoning_board_of_appeals": "Zoning Board of Appeals",
+            "government/commissions/inland_wetlands_commission": "Inland Wetlands",
+            "government/commissions/economic_development_commission": "Economic Development",
         },
     },
 }

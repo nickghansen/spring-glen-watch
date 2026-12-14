@@ -4,7 +4,6 @@ import json
 import re
 from collections import defaultdict
 
-from .civicclerk import file_url
 from .config import DOCS, OUT
 from .geo import classify, normalize
 
@@ -53,8 +52,8 @@ def build(meetings, extractions):
         n_sg = 0
         for f, e in zip(files, ex):
             for it in e["items"]:
-                a = dict(it, town=m["town"], board=m["board"], meeting_date=m["date"],
-                         minutes_link=file_url(m["tenant"], f["file_id"]))
+                a = dict(it, town=m["town"], code=m["code"], board=m["board"], meeting_date=m["date"],
+                         minutes_link=f["url"])
                 if it["town_wide"]:
                     a["sg"], a["lat"], a["lon"] = "town-wide", None, None
                 elif not it["addresses"]:
@@ -67,9 +66,10 @@ def build(meetings, extractions):
                 actions.append(a)
         meeting_rows.append({
             "town": m["town"], "board": m["board"], "meeting_date": m["date"],
-            "minutes_posted": "Y" if files else "N",
+            "meeting": m.get("name", ""),
+            "minutes_posted": "Y" if files else ("canceled" if m.get("canceled") else "N"),
             "minutes_posted_on": ", ".join(f["posted"] for f in files),
-            "minutes_link": " ".join(file_url(m["tenant"], f["file_id"]) for f in files),
+            "minutes_link": " ".join(f["url"] for f in files),
             "items": len(items) if ex else "", "spring_glen_items": n_sg if ex else "",
             "summary": " ".join(e["meeting_summary"] for e in ex),
             "cost_usd": round(sum(e["_meta"]["cost_usd"] for e in ex), 4) if ex else "",
@@ -103,7 +103,7 @@ def build(meetings, extractions):
         pt = next(((a["lat"], a["lon"]) for a in acts if a["lat"] is not None and a["sg"] == sg), (None, None))
         town = last["town"]
         base = normalize(addrs[0]) if addrs else (nums[0] if nums else last["description"][:40])
-        pid = f"{town[:3].upper()}-{slug(base)}"
+        pid = f"{last['code']}-{slug(base)}"
         upcoming = [a for a in acts if a["next_date"]]
         projects.append({
             "project_id": pid, "town": town, "spring_glen": sg,
@@ -137,7 +137,7 @@ PROJECT_COLS = ["project_id", "town", "spring_glen", "addresses", "description",
 ACTION_COLS = ["project_id", "town", "board", "meeting_date", "app_number", "app_type",
                "addresses", "spring_glen", "action", "action_detail", "next_step", "next_date",
                "related_refs", "minutes_link"]
-MEETING_COLS = ["town", "board", "meeting_date", "minutes_posted", "minutes_posted_on", "items",
+MEETING_COLS = ["town", "board", "meeting_date", "meeting", "minutes_posted", "minutes_posted_on", "items",
                 "spring_glen_items", "summary", "minutes_link", "cost_usd"]
 
 
