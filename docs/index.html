@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring Glen land-use watch</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  :root { --ink:#1d2330; --muted:#5d6675; --line:#dfe3ea; --bg:#f7f8fa;
+          --open:#d97706; --yes:#15803d; --no:#b91c1c; --sg:#2563eb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 -apple-system, system-ui, sans-serif; color:var(--ink);
+         display:grid; grid-template-columns: 380px 1fr; height:100vh; }
+  aside { border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; background:#fff; }
+  header { padding:14px 16px 10px; border-bottom:1px solid var(--line); }
+  h1 { font-size:17px; margin:0 0 2px; }
+  .sub { color:var(--muted); font-size:12px; }
+  .tabs { display:flex; gap:4px; margin-top:10px; }
+  .tabs button, .filters select { font:inherit; font-size:13px; border:1px solid var(--line);
+         background:#fff; border-radius:6px; padding:4px 10px; cursor:pointer; }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .filters { display:flex; gap:6px; flex-wrap:wrap; padding:8px 16px; border-bottom:1px solid var(--line); background:var(--bg); }
+  .filters label { font-size:12px; color:var(--muted); display:flex; align-items:center; gap:4px; }
+  #list { overflow:auto; flex:1; }
+  .card { padding:10px 16px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .card:hover, .card.sel { background:var(--bg); }
+  .card .t { font-weight:600; }
+  .card .m { color:var(--muted); font-size:12px; }
+  .pill { display:inline-block; font-size:11px; padding:0 6px; border-radius:9px; color:#fff; margin-right:4px; vertical-align:1px; }
+  .open { background:var(--open); } .yes { background:var(--yes); } .no { background:var(--no); }
+  .tag { display:inline-block; font-size:11px; padding:0 6px; border-radius:9px; border:1px solid var(--line); color:var(--muted); }
+  table { border-collapse:collapse; width:100%; font-size:12px; }
+  td, th { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { position:sticky; top:0; background:#fff; }
+  #map { height:100vh; }
+  .leaflet-popup-content { width:320px !important; }
+  .tl { margin:6px 0 0; padding-left:16px; font-size:12px; }
+  a { color:var(--sg); }
+  @media (max-width: 760px) { body { grid-template-columns:1fr; grid-template-rows: 50vh 50vh; } #map { height:50vh; } }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <h1>Spring Glen land-use watch</h1>
+    <div class="sub" id="asof">Hamden P&amp;Z, ZBA, Inland Wetlands, Economic Development minutes</div>
+    <div class="tabs"><button data-tab="projects" class="on">Projects</button><button data-tab="meetings">Meetings</button></div>
+  </header>
+  <div class="filters" id="filters">
+    <select id="fBoard"><option value="">All boards</option></select>
+    <select id="fStatus"><option value="">Any status</option><option value="open">Pending</option><option value="yes">Approved</option><option value="no">Denied / withdrawn</option></select>
+  </div>
+  <div id="list"></div>
+</aside>
+<div id="map"></div>
+<script>
+const OPEN = s => ({approved:'yes', approved_with_conditions:'yes', denied:'no', denied_without_prejudice:'no', withdrawn:'no'})[s] || 'open';
+const LABEL = s => s.replace(/_/g, ' ');
+const COLOR = {open:'#d97706', yes:'#15803d', no:'#b91c1c'};
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const title = p => p.addresses || (p.description.length > 70 ? p.description.slice(0, 67) + '…' : p.description);
+const fmt = d => d ? new Date(d + 'T12:00').toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'}) : '';
+
+const map = L.map('map', {zoomSnap: 0.5});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {maxZoom: 19, attribution: '&copy; OpenStreetMap contributors'}).addTo(map);
+const markers = {};
+let data, tab = 'projects', selected = null;
+
+Promise.all(['spring-glen.geojson', 'town-line.geojson', 'data.json'].map(f => fetch(f).then(r => r.json())))
+.then(([sg, line, d]) => {
+  data = d;
+  const sgl = L.geoJSON(sg, {style: {color:'#2563eb', weight:2.5, fillOpacity:0.06}}).addTo(map);
+  L.geoJSON(line, {style: {color:'#b91c1c', weight:2, dashArray:'6 5', opacity:0.7}}).addTo(map)
+    .bindTooltip('Hamden / North Haven line', {sticky:true});
+  map.fitBounds(sgl.getBounds().pad(0.08));
+  const boards = [...new Set(d.projects.flatMap(p => p.timeline.map(t => t.board)))].sort();
+  for (const b of boards) document.getElementById('fBoard').add(new Option(b, b));
+  const last = d.meetings.find(m => m.minutes_posted === 'Y');
+  if (last) document.getElementById('asof').textContent += ` · latest minutes: ${fmt(last.meeting_date)}`;
+  for (const p of d.projects) {
+    if (p.lat == null) continue;
+    const m = L.circleMarker([p.lat, p.lon], {radius: 7, weight: 2,
+      color: '#fff', fillColor: COLOR[OPEN(p.status)], fillOpacity: 0.9});
+    m.bindPopup(() => popup(p));
+    m.on('click', () => select(p.project_id, false));
+    markers[p.project_id] = m;
+  }
+  render();
+});
+
+function visible() {
+  const bd = fBoard.value, st = fStatus.value;
+  return data.projects.filter(p => (!bd || p.timeline.some(t => t.board === bd)) && (!st || OPEN(p.status) === st))
+    .sort((a, b) => b.last_seen.localeCompare(a.last_seen));
+}
+
+function popup(p) {
+  return `<b>${esc(title(p))}</b><br>
+    <span class="pill ${OPEN(p.status)}">${esc(LABEL(p.status))}</span>
+    <div style="margin-top:6px">${esc(p.description)}</div>
+    ${p.next_step ? `<div style="margin-top:4px"><b>Next:</b> ${esc(p.next_step)}${p.next_date ? ' (' + fmt(p.next_date) + ')' : ''}</div>` : ''}
+    <ol class="tl">${p.timeline.map(t => `<li>${fmt(t.meeting_date)} · ${esc(t.board)}${t.app_number ? ' #' + esc(t.app_number) : ''}: ${esc(LABEL(t.action))}. ${esc(t.action_detail)} <a href="${esc(t.minutes_link)}" target="_blank">minutes</a></li>`).join('')}</ol>`;
+}
+
+function select(id, pan = true) {
+  selected = id;
+  const m = markers[id];
+  if (m && pan) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 16)); m.openPopup(); }
+  document.querySelectorAll('.card').forEach(c => c.classList.toggle('sel', c.dataset.id === id));
+}
+
+function render() {
+  const list = document.getElementById('list');
+  document.getElementById('filters').style.display = tab === 'projects' ? '' : 'none';
+  if (tab === 'meetings') {
+    list.innerHTML = `<table><tr><th>Date</th><th>Board</th><th>Minutes</th><th>Spring Glen items</th><th>Summary</th></tr>` +
+      data.meetings.map(m => `<tr><td>${fmt(m.meeting_date)}</td><td>${esc(m.board)}</td>
+        <td>${m.minutes_posted === 'Y' ? `<a href="${esc(m.minutes_link.split(' ')[0])}" target="_blank">posted ${esc(m.minutes_posted_on)}</a>` : 'not yet'}</td>
+        <td>${esc(m.spring_glen_items)}</td><td>${esc(m.summary)}</td></tr>`).join('') + `</table>`;
+    for (const m of Object.values(markers)) m.addTo(map);
+    return;
+  }
+  const v = visible(), ids = new Set(v.map(p => p.project_id));
+  for (const [id, m] of Object.entries(markers)) ids.has(id) ? m.addTo(map) : m.remove();
+  list.innerHTML = v.length ? v.map(p => `<div class="card" data-id="${esc(p.project_id)}">
+      <div class="t">${esc(title(p))}</div>
+      <div><span class="pill ${OPEN(p.status)}">${esc(LABEL(p.status))}</span>
+        <span class="m">${esc(p.boards)} · ${fmt(p.last_seen)}</span></div>
+      <div class="m">${esc(p.description)}</div>
+      ${p.next_step ? `<div class="m"><b>Next:</b> ${esc(p.next_step)}${p.next_date ? ' (' + fmt(p.next_date) + ')' : ''}</div>` : ''}
+      ${p.lat == null ? '<div class="m"><i>Not on map: address could not be located</i></div>' : ''}
+    </div>`).join('') : '<div class="card m">Nothing matches these filters.</div>';
+  list.querySelectorAll('.card[data-id]').forEach(c => c.onclick = () => select(c.dataset.id));
+}
+
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  tab = b.dataset.tab; document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b)); render();
+});
+['fBoard', 'fStatus'].forEach(id => document.getElementById(id).onchange = render);
+</script>
+</body>
+</html>

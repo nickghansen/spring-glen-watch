@@ -1,0 +1,1099 @@
+[
+ {
+  "event_id": 6013,
+  "date": "2025-12-03",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11404,
+    "posted": "2025-12-11",
+    "name": "IWC 12.3.25 Minutes (Revised)"
+   }
+  ],
+  "agenda_file_id": 11339,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 5961,
+  "date": "2025-12-09",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeeting",
+  "minutes": [
+   {
+    "file_id": 11447,
+    "posted": "2025-12-15",
+    "name": "12.9.25 Economic Development Commission"
+   }
+  ],
+  "agenda_file_id": 11373,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 6577,
+  "date": "2025-12-09",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11454,
+    "posted": "2025-12-16",
+    "name": "PZC 12.9.25 Minutes"
+   }
+  ],
+  "agenda_file_id": 11360,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 6594,
+  "date": "2025-12-18",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals--CANCELED",
+  "minutes": [],
+  "agenda_file_id": 11432,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7619,
+  "date": "2025-12-20",
+  "category_id": 47,
+  "name": "Site Inspection: 160 Hartford Turnpike",
+  "minutes": [
+   {
+    "file_id": 11476,
+    "posted": "2025-12-22",
+    "name": "IWC 25-1270: 160 Hartford Turnpike\u2014Site Inspection Report"
+   }
+  ],
+  "agenda_file_id": 11475,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7552,
+  "date": "2026-01-07",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11562,
+    "posted": "2026-01-14",
+    "name": "IWC 1.7.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 11490,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7707,
+  "date": "2026-01-13",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11745,
+    "posted": "2026-02-17",
+    "name": "Economic Development Committee Regular Meeting Amended Minutes - January 13, 2026"
+   }
+  ],
+  "agenda_file_id": 11532,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7590,
+  "date": "2026-01-13",
+  "category_id": 51,
+  "name": "CANCELED--Planning & Zoning Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 11524,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7876,
+  "date": "2026-01-15",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 11523,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7591,
+  "date": "2026-01-27",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11649,
+    "posted": "2026-02-03",
+    "name": "PZC 1.27.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 11609,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7553,
+  "date": "2026-02-04",
+  "category_id": 47,
+  "name": "CANCELED\u2014Inland Wetlands Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 11629,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7708,
+  "date": "2026-02-10",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11744,
+    "posted": "2026-02-17",
+    "name": "Economic Development Commission Regular Meeting Minutes - February 10, 2026"
+   }
+  ],
+  "agenda_file_id": 11664,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 8091,
+  "date": "2026-02-10",
+  "category_id": 51,
+  "name": "Planning and Zoning Commission Annual Meeting",
+  "minutes": [
+   {
+    "file_id": 11728,
+    "posted": "2026-02-13",
+    "name": "PZC 2.10.26 Annual Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 11727,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7592,
+  "date": "2026-02-10",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 11758,
+    "posted": "2026-02-19",
+    "name": "PZC 2.10.26 Regular Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 11653,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7877,
+  "date": "2026-02-19",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 11730,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7593,
+  "date": "2026-02-24",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 12799,
+    "posted": "2026-03-04",
+    "name": "PZC 2.24.26 Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 12767,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7554,
+  "date": "2026-03-04",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 12852,
+    "posted": "2026-03-11",
+    "name": "IWC 3.4.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 12801,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7709,
+  "date": "2026-03-10",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 12888,
+    "posted": "2026-03-17",
+    "name": "Economic Development Commission Minutes March 10th, 2026"
+   }
+  ],
+  "agenda_file_id": 12831,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7594,
+  "date": "2026-03-10",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 12886,
+    "posted": "2026-03-17",
+    "name": "PZC 3.10.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 12804,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7878,
+  "date": "2026-03-19",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 12929,
+    "posted": "2026-03-26",
+    "name": "ZBA 3.19.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 12873,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7595,
+  "date": "2026-03-24",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 12988,
+    "posted": "2026-04-10",
+    "name": "PZC 3.24.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 12911,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 8261,
+  "date": "2026-03-25",
+  "category_id": 47,
+  "name": "Site Inspection: IWC 26-1271 (Benham and Treadwell Street Sidewalks)",
+  "minutes": [],
+  "agenda_file_id": 12872,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7555,
+  "date": "2026-04-08",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13032,
+    "posted": "2026-04-17",
+    "name": "IWC 4.8.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 12952,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7710,
+  "date": "2026-04-14",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13241,
+    "posted": "2026-05-18",
+    "name": "Approved Amended Minutes \u2014 Economic Development Commission Regular Meeting Minutes April 14th, 2026"
+   }
+  ],
+  "agenda_file_id": 12989,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7596,
+  "date": "2026-04-14",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 13000,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7879,
+  "date": "2026-04-16",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": null,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7597,
+  "date": "2026-04-28",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13141,
+    "posted": "2026-05-05",
+    "name": "PZC 4.28.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13067,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7556,
+  "date": "2026-05-06",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13209,
+    "posted": "2026-05-13",
+    "name": "IWC 5.6.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13108,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7711,
+  "date": "2026-05-12",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13243,
+    "posted": "2026-05-18",
+    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 May 12th, 2026"
+   }
+  ],
+  "agenda_file_id": 13182,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7598,
+  "date": "2026-05-12",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13270,
+    "posted": "2026-05-21",
+    "name": "PZC 5.12.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13157,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 8377,
+  "date": "2026-05-20",
+  "category_id": 47,
+  "name": "Site Inspection: IWC 26-1272 (275 Mount Carmel Avenue)",
+  "minutes": [],
+  "agenda_file_id": 13204,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7880,
+  "date": "2026-05-21",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13283,
+    "posted": "2026-05-28",
+    "name": "ZBA 5.21.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13245,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7599,
+  "date": "2026-05-26",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13316,
+    "posted": "2026-06-03",
+    "name": "PZC 5.26.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13274,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 8378,
+  "date": "2026-05-27",
+  "category_id": 47,
+  "name": "Site Inspection: IWC 26-1273 (1605 Sherman Avenue)",
+  "minutes": [],
+  "agenda_file_id": 13205,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 8387,
+  "date": "2026-05-28",
+  "category_id": 47,
+  "name": "Site Inspection: RWA de minmis requests at the Lake Whitney Upper Basin (0 Connolly Parkway)",
+  "minutes": [],
+  "agenda_file_id": 13258,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7557,
+  "date": "2026-06-03",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13375,
+    "posted": "2026-06-15",
+    "name": "IWC 6.3.26 Minutes (Revised)"
+   }
+  ],
+  "agenda_file_id": 13278,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7712,
+  "date": "2026-06-09",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13360,
+    "posted": "2026-06-11",
+    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 June 9th, 2026"
+   }
+  ],
+  "agenda_file_id": 13327,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7600,
+  "date": "2026-06-09",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13384,
+    "posted": "2026-06-16",
+    "name": "PZC 6.9.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13319,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7881,
+  "date": "2026-06-18",
+  "category_id": 61,
+  "name": "CANCELED: Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 13393,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7601,
+  "date": "2026-06-23",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13424,
+    "posted": "2026-06-30",
+    "name": "PZC 6.23.26 Public Hearing and Regular Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 13399,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 8411,
+  "date": "2026-06-24",
+  "category_id": 47,
+  "name": "Site Inspection: IWC 26-1274\u2014555 Sherman Avenue",
+  "minutes": [],
+  "agenda_file_id": 13363,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7558,
+  "date": "2026-07-01",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13638,
+    "posted": "2026-08-06",
+    "name": "IWC 7.1.26 Minutes (Amended)"
+   }
+  ],
+  "agenda_file_id": 13416,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7713,
+  "date": "2026-07-14",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13581,
+    "posted": "2026-07-28",
+    "name": "Economic Development Commission, Regular Meeting Minutes \u2014 July 14th, 2026"
+   }
+  ],
+  "agenda_file_id": 13486,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7603,
+  "date": "2026-07-14",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13528,
+    "posted": "2026-07-21",
+    "name": "PZC 7.14.26 Public Hearing and Regular Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 13490,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7882,
+  "date": "2026-07-16",
+  "category_id": 61,
+  "name": "CANCELED: Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 13485,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7604,
+  "date": "2026-07-28",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13683,
+    "posted": "2026-08-12",
+    "name": "PZC 7.28.26 Public Hearing and Regular Meeting Minutes (Amended)"
+   }
+  ],
+  "agenda_file_id": 13546,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7559,
+  "date": "2026-08-05",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13780,
+    "posted": "2026-08-27",
+    "name": "IWC 8.5.26 Minutes (Revised)"
+   }
+  ],
+  "agenda_file_id": 13599,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7714,
+  "date": "2026-08-11",
+  "category_id": 39,
+  "name": "**CANCELLED \u2014 Economic Development Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": null,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7605,
+  "date": "2026-08-11",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13716,
+    "posted": "2026-08-18",
+    "name": "PZC 8.11.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13660,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7883,
+  "date": "2026-08-20",
+  "category_id": 61,
+  "name": "CANCELED\u2014Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 13746,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 8546,
+  "date": "2026-09-01",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Special Meeting",
+  "minutes": [
+   {
+    "file_id": 13800,
+    "posted": "2026-09-02",
+    "name": "Site Walk Write-Up"
+   }
+  ],
+  "agenda_file_id": 13788,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7560,
+  "date": "2026-09-02",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13858,
+    "posted": "2026-09-09",
+    "name": "IWC 9.2.26 Regular Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 13777,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 8544,
+  "date": "2026-09-03",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Special Meeting",
+  "minutes": [
+   {
+    "file_id": 13865,
+    "posted": "2026-09-10",
+    "name": "ZBA 9.3.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 13773,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7715,
+  "date": "2026-09-08",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 13906,
+    "posted": "2026-09-15",
+    "name": "Economic Development Commission, Regular Meeting \u2014 September 8th, 2026"
+   }
+  ],
+  "agenda_file_id": 13828,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7607,
+  "date": "2026-09-08",
+  "category_id": 51,
+  "name": "CANCELED: Planning & Zoning Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 13832,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7884,
+  "date": "2026-09-17",
+  "category_id": 61,
+  "name": "CANCELED: Zoning Board of Appeals Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 13831,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7608,
+  "date": "2026-09-22",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14059,
+    "posted": "2026-10-05",
+    "name": "PZC 9.22.26 Regular Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 13916,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 8553,
+  "date": "2026-09-24",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission: Site Inspection\u2014Pardee Brook Diversion Channel (2623 Dixwell Avenue )",
+  "minutes": [],
+  "agenda_file_id": 13902,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 8554,
+  "date": "2026-10-01",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission: Site Inspection\u2014Hamden Hills Drive Bridge over Shepard Brook",
+  "minutes": [],
+  "agenda_file_id": 13903,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7561,
+  "date": "2026-10-07",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14110,
+    "posted": "2026-10-14",
+    "name": "IWC 10.7.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 14026,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7716,
+  "date": "2026-10-13",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14155,
+    "posted": "2026-10-20",
+    "name": "Economic Development Commission, Regular Meeting \u2014 October 13th, 2026"
+   }
+  ],
+  "agenda_file_id": 14096,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7609,
+  "date": "2026-10-13",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14150,
+    "posted": "2026-10-20",
+    "name": "PZC 10.13.26 Regular Meeting Minutes"
+   }
+  ],
+  "agenda_file_id": 14068,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7885,
+  "date": "2026-10-15",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14151,
+    "posted": "2026-10-20",
+    "name": "ZBA 10.15.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 14088,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7610,
+  "date": "2026-10-27",
+  "category_id": 51,
+  "name": "CANCELED: Planning & Zoning Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": null,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7562,
+  "date": "2026-11-04",
+  "category_id": 47,
+  "name": "CANCELED\u2014Inland Wetlands Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": null,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7717,
+  "date": "2026-11-10",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14301,
+    "posted": "2026-11-17",
+    "name": "Economic Development Commission, Regular Meeting \u2014 November 10th, 2026"
+   }
+  ],
+  "agenda_file_id": 14250,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7611,
+  "date": "2026-11-10",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14306,
+    "posted": "2026-11-17",
+    "name": "PZC 11.10.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 14230,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7886,
+  "date": "2026-11-19",
+  "category_id": 61,
+  "name": "Zoning Board of Appeals Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14411,
+    "posted": "2026-11-27",
+    "name": "ZBA 11.19.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 14289,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Zoning Board of Appeals"
+ },
+ {
+  "event_id": 7612,
+  "date": "2026-11-24",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14424,
+    "posted": "2026-12-01",
+    "name": "PZC 11.24.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 14311,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 7563,
+  "date": "2026-12-02",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14490,
+    "posted": "2026-12-09",
+    "name": "IWC 12.2.26 Minutes"
+   }
+  ],
+  "agenda_file_id": 14417,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ },
+ {
+  "event_id": 7718,
+  "date": "2026-12-08",
+  "category_id": 39,
+  "name": "Economic Development Commission Regular Meeting",
+  "minutes": [
+   {
+    "file_id": 14497,
+    "posted": "2026-12-10",
+    "name": "Economic Development Commission, Regular Meeting Minutes  \u2014 December 8th, 2026"
+   }
+  ],
+  "agenda_file_id": 14445,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Economic Development"
+ },
+ {
+  "event_id": 7613,
+  "date": "2026-12-08",
+  "category_id": 51,
+  "name": "Planning & Zoning Commission Regular Meeting",
+  "minutes": [],
+  "agenda_file_id": 14439,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Planning & Zoning"
+ },
+ {
+  "event_id": 8631,
+  "date": "2026-12-13",
+  "category_id": 47,
+  "name": "Inland Wetlands Commission: Site Inspection at 560 Newhall Street (IWC #26-1277)",
+  "minutes": [],
+  "agenda_file_id": null,
+  "town": "Hamden",
+  "tenant": "hamdenct",
+  "board": "Inland Wetlands"
+ }
+]
