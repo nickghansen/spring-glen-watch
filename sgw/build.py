@@ -67,7 +67,8 @@ def build(meetings, extractions):
         meeting_rows.append({
             "town": m["town"], "board": m["board"], "meeting_date": m["date"],
             "meeting": m.get("name", ""),
-            "minutes_posted": "Y" if files else ("canceled" if m.get("canceled") else "N"),
+            "minutes_posted": "Y" if files else ("canceled" if m.get("canceled") else
+                               "site visit" if re.search(r"site (inspection|walk|visit)", m.get("name", ""), re.I) else "N"),
             "minutes_posted_on": ", ".join(f["posted"] for f in files),
             "minutes_link": " ".join(f["url"] for f in files),
             "items": len(items) if ex else "", "spring_glen_items": n_sg if ex else "",

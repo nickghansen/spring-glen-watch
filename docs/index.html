@@ -141,7 +141,7 @@ function render() {
   if (tab === 'meetings') {
     list.innerHTML = `<table><tr><th>Date</th><th>Town</th><th>Board</th><th>Minutes</th><th>Spring Glen items</th><th>Summary</th></tr>` +
       data.meetings.map(m => `<tr><td>${fmt(m.meeting_date)}</td><td>${esc(m.town)}</td><td>${esc(m.board)}</td>
-        <td>${m.minutes_posted === 'Y' ? `<a href="${esc(m.minutes_link.split(' ')[0])}" target="_blank">posted ${esc(m.minutes_posted_on)}</a>` : (m.minutes_posted === 'canceled' ? 'canceled' : 'not yet')}</td>
+        <td>${m.minutes_posted === 'Y' ? `<a href="${esc(m.minutes_link.split(' ')[0])}" target="_blank">posted ${esc(m.minutes_posted_on)}</a>` : (m.minutes_posted === 'N' ? 'not yet' : m.minutes_posted)}</td>
         <td>${esc(m.spring_glen_items)}</td><td>${esc(m.summary)}</td></tr>`).join('') + `</table>`;
     for (const m of Object.values(markers)) m.addTo(map);
     return;

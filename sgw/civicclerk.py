@@ -1,6 +1,7 @@
 """CivicClerk public API: list meetings and fetch minutes as plain text."""
 import io
 import json
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -47,7 +48,7 @@ def list_meetings(tenant, category_ids, since, until):
                 "date": e["startDateTime"][:10],
                 "category_id": e["categoryId"],
                 "name": e["eventName"],
-                "canceled": False,
+                "canceled": bool(re.search(r"cancel", e["eventName"], re.I)),
                 "minutes": [{"file_id": f["fileId"], "posted": f["publishOn"][:10], "name": f["name"],
                              "url": file_url(tenant, f["fileId"])} for f in minutes],
                 "agenda_file_id": agenda[0]["fileId"] if agenda else None,
